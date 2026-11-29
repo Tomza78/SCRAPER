@@ -1,41 +1,5 @@
 window.dailyTrends = [
   {
-    "id": "1y6dn90",
-    "title": "Two Californian Nvidia AI chip customers are really Chinese-owned companies used as workaround for government export controls",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y6dn90/two_californian_nvidia_ai_chip_customers_are/",
-    "author": "TorukMaktoM",
-    "score": 477,
-    "selftext": "One of the two companies is one of Nvidia's \"preferred partners,\" while the other was renamed after its Chinese parent company was blackisted.\n\nWhile Nvidia is only allowed to sell its most advanced AI chips to whitelisted companies, it appears that two of its Californian customers are actually fronts for Chinese companies. Further, one of the Californian companies was renamed after its Chinese parent company was blacklisted, *CBS News* [reports](https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/?ftag=CNM-00-10aab7e&linkId=1044476596). The other one, which is on Nvidia's list of \"preferred partners,\" is owned by a Chinese firm whose CEO graduated from a Chinese military university. It's reported that U.S.-based, Chinese-owned companies have been used as a way to work around export controls designed to prevent Nvidia's chips from being sold wholesale to China. Chips are routinely sold to companies in the U.S. before being leased or shipped to other companies in Southeast Asia.",
-    "subreddit": "StockMarket",
-    "created_utc": 1795732612,
-    "thumbnail": "https://external-preview.redd.it/CogJhiTdnJnuR9cpLnk02QvFLHLI8durs1kxaZVtqt4.png?width=140&height=78&auto=webp&s=5c0c71047e60353aa66a2cb174f1703531df99ce",
-    "top_comments": [
-      {
-        "body": "lol, it’s going to turn out that like 50% of this bubble was because Jensen was selling to China more than US",
-        "score": 144,
-        "author": "ToasterBathTester"
-      },
-      {
-        "body": "I would not be surprised if it’s more than 50%. \n\nI also wonder how many chips are just sitting in warehouses depreciating.",
-        "score": 54,
-        "author": "WinterDice"
-      },
-      {
-        "body": "Rubio and his team are releasing this info. They’re turning on Trump and using this to bring him down.",
-        "score": 46,
-        "author": "PoliticsIsDepressing"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-27",
-    "savedAt": {
-      "_seconds": 1795796833,
-      "_nanoseconds": 276000000
-    }
-  },
-  {
     "id": "1y6wwtm",
     "title": "Exclusive: Banks look to dump AI debt",
     "url": "https://www.reddit.com/r/StockMarket/comments/1y6wwtm/exclusive_banks_look_to_dump_ai_debt/",
@@ -64,7 +28,12 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-11-28",
+    "savedAt": {
+      "_seconds": 1795879167,
+      "_nanoseconds": 51000000
+    }
   },
   {
     "id": "1y6wcfg",
@@ -95,7 +64,12 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-11-28",
+    "savedAt": {
+      "_seconds": 1795879167,
+      "_nanoseconds": 829000000
+    }
   },
   {
     "id": "1y71cne",
@@ -126,42 +100,11 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y6f156",
-    "title": "AI power bottleneck, buildout looks like 5 years and the fix is not just \"add more power\"",
-    "url": "https://www.reddit.com/r/investing/comments/1y6f156/ai_power_bottleneck_buildout_looks_like_5_years/",
-    "author": "DaiZzedandConFuZed",
-    "score": 68,
-    "selftext": "EEs of reddit, am I insane with this?  \n  \nSo after spending my Thanksgiving looking at power requirements for datacenters, I've noticed something that no one seems to focus on, the how AI uses power.\n\nThe problem: AI (or GPUs) use power in surges, massive up-downs that would drive a power grid crazy.\n\nIt's showing in Virginia and Texas: [PJM](https://build.inc/insights/pjm-ride-through-rules-data-centers) and [ERCOT ](https://3dfs.com/articles/ercot-nogrr282-plain-english/10/2026)put out mandates that require data centers ride through grid disturbances and smooth out massive power swings.\n\nYou can't just \"build generators off grid\" and solve this issue, you need at least a ridiculous amount of gear (AI gave me a list but I barely understand half of it, grid-forming batteries (BESS), supercapacitors, STATCOMs, and active harmonic filters)\n\nEvery single piece of that gear is backlogged 3-5 years and not one of the large sites (Ohio and New Mexico) seem to have them. How are they going to plug in the billions of dollars of GPUs they currently have? Even if they have \"generators\" or \"can produce power\"\n\nI've sold my NVDA and plan on going after the electrical stocks (ETN, GEV, VRT, POWL, FLNC).",
-    "subreddit": "investing",
-    "created_utc": 1795736928,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "There are several etfs that capture this entire niche. AiPO being one of them. Great time to buy, its near its all time low. ",
-        "score": 33,
-        "author": "_Underscore_Unders"
-      },
-      {
-        "body": "An ETF with underlying assets like Bloom energy and GE Verona that are still up like 5x over the 5 years too.\n\nAll time low is pretty freaking misleading.",
-        "score": 23,
-        "author": "imgram"
-      },
-      {
-        "body": "Yeah that ETF has only existed for little over a year when these stock skyrocketed.",
-        "score": 13,
-        "author": "pedrots1987"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-27",
+    "dateString": "2026-11-28",
     "savedAt": {
-      "_seconds": 1795796834,
-      "_nanoseconds": 785000000
+      "_seconds": 1795879168,
+      "_nanoseconds": 486000000
     }
   },
   {
@@ -193,131 +136,38 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y6t4sl",
-    "title": "Baby bonds from AMG have high yields and high credit ratings, are they a good buy?",
-    "url": "https://www.reddit.com/r/investing/comments/1y6t4sl/baby_bonds_from_amg_have_high_yields_and_high/",
-    "author": "plus50_jd96",
-    "score": 17,
-    "selftext": "AMG (Affiliated Managers Group) has four baby bonds (MGR/MGRB/MGRD/MGRE). They all carry Baa1 Moody rating which is higher than preferreds from most major banks! Yet they yield 8\\~8.6%. I owned a bunch but not sure why the prices are so good.\n\nAMG has significant up and downs over the last 30+ years but never went bankrupt. It pays little dividend on purpose but that doesn't mean it's in trouble.​ So what is missing or just a good fixed income opportunity?",
-    "subreddit": "investing",
-    "created_utc": 1795785689,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "They're callable, so they may go away in a few years",
-        "score": 5,
-        "author": "the_humeister"
-      },
-      {
-        "body": "It provides investment services to mutual funds and institutions, whatever that means. That's why I'm asking the question!",
-        "score": 1,
-        "author": "plus50_jd96"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-27",
+    "dateString": "2026-11-28",
     "savedAt": {
-      "_seconds": 1795796837,
-      "_nanoseconds": 876000000
+      "_seconds": 1795879169,
+      "_nanoseconds": 244000000
     }
   },
   {
-    "id": "1y6mmc9",
-    "title": "Vanguard’s VALU looks like a cheaper, true UCITS equivalent of VT any reason for a new non-US investor to still choose VWRA?",
-    "url": "https://www.reddit.com/r/investing/comments/1y6mmc9/vanguards_valu_looks_like_a_cheaper_true_ucits/",
-    "author": "Roahard",
-    "score": 13,
-    "selftext": "I've spent the past few months reading up on global ETFs and tax rules before putting my money in for the long run.\n\nSince I'm outside the US, buying VT directly makes no sense because of the 30% dividend withholding tax and US estate tax risk. For a long time, VWRA looked like the obvious default for a one-fund portfolio, even though it skips small-caps and has a higher fee.\n\nRight when I was ready to start buying monthly, I saw Vanguard launched VALU (FTSE Global All-Cap UCITS USD Acc) back in August. From what I can tell, VALU is finally the actual UCITS equivalent of VT:\n\n* Same index as VT: Tracks the FTSE Global All Cap (around 6,400 holdings covering large, mid, and small caps),while VWRA stops at \\~3,800 large and mid-cap stocks.\n* Half the fee: 0.07% TER vs 0.14% for VWRA.\n* Easier monthly buys: Around $4.60 a share instead of \\~$179, so I don't end up with a bunch of uninvested cash sitting around every month.\n\nI'm starting from zero for a 20+ year horizon, so on paper VALU looks like the easy choice. Still, most threads here recommend VWRA automatically.\n\nIf you were starting from scratch today, would you go 100% VALU over VWRA?",
-    "subreddit": "investing",
-    "created_utc": 1795762205,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "u did the homework so i'll skip the basics. on paper VALU wins, cheaper + small caps + same index as VT. the stuff the factsheet doesn't show is what i'd check before going 100%:\n\n1. new funds can have wider bid/ask than VWRA, and if ur buying monthly that cost can eat more than the 0.07% u save on TER. look at the live spread on the exchange ur broker actually uses\n2. TER is the sticker price, tracking diff is what u really pay. VALU only has a few months of data so nobody knows yet\n3. check ur broker lists it on an exchange/currency that works for u, w/o extra fx fees\n\nsmall caps are only like 10% of the index so the return diff vs VWRA will be tiny either way. and it's vanguard, pulled in a lot of money fast, so closure risk is prob low\n\nimo if the spread looks fine at ur broker, VALU is the better pick starting from zero. but honestly the gap between these 2 is way smaller than the cost of sitting in cash for another 3 months deciding lol",
-        "score": 6,
-        "author": "yesyanyan"
-      },
-      {
-        "body": "The share price point is nonsense, leftover cash on a monthly buy is a rounding error over 20 years, not a criterion. Fractional shares exist at basically every broker worth using anyway.",
-        "score": 4,
-        "author": "Secure_Plastic_3425"
-      },
-      {
-        "body": "I personally don't like owning small caps without value/profitability screening. More isn't always better.",
-        "score": 2,
-        "author": "Fapados"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-27",
-    "savedAt": {
-      "_seconds": 1795796838,
-      "_nanoseconds": 432000000
-    }
-  },
-  {
-    "id": "1y6me65",
-    "title": "Nomura says AI server revenue jumps from $364B to $886B in 1 year, then grows only 24% the year after",
-    "url": "https://www.reddit.com/r/investing/comments/1y6me65/nomura_says_ai_server_revenue_jumps_from_364b_to/",
+    "id": "1y7hfmh",
+    "title": "A Coherent director bought about $50M of COHR over 3 trading days",
+    "url": "https://www.reddit.com/r/investing/comments/1y7hfmh/a_coherent_director_bought_about_50m_of_cohr_over/",
     "author": "AlphaYou_net",
-    "score": 26,
-    "selftext": "Nomura's new forecast for global AI server revenue:   \n  \n$364B in 2026 (+90%), $886B in 2027 (+143%), then $1.1T in 2028, which is +24%, so even the bull case has growth falling off a cliff in 2028.\n\nThink Dell, HPE, Super Micro, the guys selling the boxes.   \n  \nIf the bank making the bullish call already pencils growth dropping from 143% to 24%, those names get priced on 2028 long before 2027 shows up in their results.",
+    "score": 53,
+    "selftext": "Stephen Pagliuca sits on Coherent's board and filed 2 Form 4s this week.   \n  \nNeither buy was booked months ahead, so they chose to buy this week.\n\nFirst came $15.2M on Nov 20. Then another $34.7M across Nov 23 and 24, with Nov 23 fills going as high as $222.\n\nThe next day the stock was cheaper, and they kept buying anyway.\n\nFriday it closed at $223.8",
     "subreddit": "investing",
-    "created_utc": 1795761371,
+    "created_utc": 1795855616,
     "thumbnail": "self",
     "top_comments": [
       {
-        "body": ">growth falling off a cliff in 2028\n\nWhen I was a junior analyst we would always make fun of the journalists who never understood the concept of a base effect.",
-        "score": 28,
-        "author": "mindaro_sienna"
+        "body": "Bought as high as $222 on the 23rd and it closed Friday at $223.8. Fifty million dollars for a buck eighty a share, hell of a signal",
+        "score": 17,
+        "author": "Timely-Park-3027"
       },
       {
-        "body": "I wish my salary grew only 24% per year",
-        "score": 18,
-        "author": "Boskim0n0"
+        "body": "OP says \"it closed\", as in the value closed, not \"he closed it\". I guess the position is still open.",
+        "score": 13,
+        "author": "TheUnvanquishable"
       },
       {
-        "body": "Well yeah no growth is sustainable as a linear pattern. I don’t think anyone was dumb enough to price those companies based on forever 100%+ growth for the next 20 years. The question is more how much more money is added every year, and here we’re going from a record year of $500bn to $200bn yoy. If 2029 is $50bn or negative, then there is a real big issue. ",
-        "score": 6,
-        "author": "shannister"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y6tnry",
-    "title": "The Fed cut 3 times in late 2025. A December hike would undo two",
-    "url": "https://www.reddit.com/r/investing/comments/1y6tnry/the_fed_cut_3_times_in_late_2025_a_december_hike/",
-    "author": "TalVal_Research",
-    "score": 24,
-    "selftext": "The Fed cut three times in late 2025, to 3.50-3.75%. This September it hiked for the first time since 2023, to 3.75-4.00%.\n\n\n\nWednesday's PCE report put October inflation at 3.8%, or 3.3% without food and energy. After it, CME FedWatch priced a December hike at about 97%. That would take the rate back to 4.00-4.25%, where it was after the first 2025 cut.\n\n\n\nOne camp says the 2025 cuts came too early. The other says hiking into a stock market sell-off is the bigger mistake.\n\n\n\nWhich one was the mistake?\n\n\n\nNo position.",
-    "subreddit": "investing",
-    "created_utc": 1795787216,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Meh, Fed is going to hike into a recession like they always do.\n\nAnd Trump gets to point at the democrats. And idiots will believe it. \n\nThe stock market is just giving things a little push towards a recession, but really this action is all driven by yields. ",
-        "score": 23,
-        "author": "PlanetCosmoX"
-      },
-      {
-        "body": "They should hike 50 bps in December ",
-        "score": 9,
-        "author": "Celcius_87"
-      },
-      {
-        "body": "on the recession part, q3 gdp was revised up to 4.3% on wednesday. on yields, the 10-year was 4.85% on wednesday, down from 5.31% on october 5, so long rates have been falling while the fed hikes",
-        "score": 6,
-        "author": "TalVal_Research"
+        "body": "He was an owner of the Celtics….needs to park his cash somewhere.",
+        "score": 8,
+        "author": "lals80"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
@@ -353,57 +203,46 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-11-28",
+    "savedAt": {
+      "_seconds": 1795879171,
+      "_nanoseconds": 371000000
+    }
   },
   {
-    "id": "1y6tbno",
-    "title": "I checked if the biggest winners of the last 6 months keep going up. US stocks since 2017",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y6tbno/i_checked_if_the_biggest_winners_of_the_last_6/",
-    "author": "MomentumHunter45",
-    "score": 24,
-    "selftext": "A lot of people buy whatever went up the most in the last few months. I wanted to see if that works.  \nEach month I take all US stocks above $5 that trade at least $5M a day, that's around 2,100 stocks. I buy the top 10% by the last 6 months return, equal parts, and redo it next month. Stocks that got delisted are in the data too.  \nFrom Jan 2017 to Sep 2026, $10,000 in the winners became about $30,700. All 2,100 stocks in equal parts became $24,100.  \nThe winners did better, but with 0.2% a month for trading costs they ended at $24,300, about the same as all stocks. Just holding SPY with dividends made about $40,000, more than both.  \nThe extra came mostly from a few rockets like GME in Jan 2021. If I count every month above +100% as just +100%, the winners are only a little ahead of all stocks. The typical winner stock was flat the next month, the typical stock was up about 0.6%.  \nI also tried the classic version, 12 months without the last one. That one starts in Jul 2017. It did better, about the same as SPY before costs, behind it after costs. To be fair, these years were very good for big tech, and SPY is heavy in big tech.",
-    "subreddit": "StockMarket",
-    "created_utc": 1795786249,
+    "id": "1y7riak",
+    "title": "Has anyone used \"Exchange Funds\" to work your way out of a few single stock holdings where you'd prefer to have less exposure overall?",
+    "url": "https://www.reddit.com/r/investing/comments/1y7riak/has_anyone_used_exchange_funds_to_work_your_way/",
+    "author": "Marathon2021",
+    "score": 35,
+    "selftext": "I assume the usual use case is for employee stock compensation, and if you were a Silicon Valley FAANG person (note: I'm most definitely not) it could potentially let you ease out of a few million all wrapped up in a single stock position.\n\nCurious if anyone here has used them, and if so - is it a smart idea?  I do have one stock that has done really well over 10 years - better than I thought it would - and I kind of think I don't want to hold onto it directly any more.",
+    "subreddit": "investing",
+    "created_utc": 1795886968,
     "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "No, no taxes in it. They would make it even worse. You rebuy every month, so in a normal taxable account almost all gains are short term. SPY you just hold. In an IRA this part doesn't matter.",
-        "score": 2,
-        "author": "MomentumHunter45"
-      },
-      {
-        "body": "Cool test. Looks like most of the edge came from a handful of rockets like GME, and that's rough to stick with in real life. You'd sit through a lot of meh months waiting on the one that pays.\n\nWhat's it look like with the top 2 or 3 winners pulled out?",
-        "score": 1,
-        "author": "OpeningBellDesk"
-      },
-      {
-        "body": "nice that you kept the delisted names in, most people skip that and the results look way better than they should. one thing i'd check is equal weight vs SPY being cap weighted, a lot of the gap the last few years is just the mega caps running, so testing the winners cap weighted might close it some. the cost part is the real lesson tho, 0.2% a month turning a win into a tie is what happens to most strategies once you add real fills",
-        "score": 1,
-        "author": "TheDeltaGhost8"
-      }
-    ],
+    "top_comments": [],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
   },
   {
-    "id": "1y65guh",
-    "title": "Are half-day market moves even worth taking seriously?",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y65guh/are_halfday_market_moves_even_worth_taking/",
-    "author": "RalphKiel",
-    "score": 12,
-    "selftext": "US markets reopen Friday for just 3.5 hours after Thanksgiving. Wednesday was already mixed, with SPY down 0.29%, QQQ down 0.65%, and IWM up 0.65%. \n\nAdd potentially lighter holiday volume, and I'm wondering how much weight people actually give Friday's price action. Would you trust a big move during a shortened session, or wait until Monday before reading too much into it?",
+    "id": "1y6xxvs",
+    "title": "Amazon fell 8.7% going into Black Friday while Walmart, Target and Home Depot rose",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1y6xxvs/amazon_fell_87_going_into_black_friday_while/",
+    "author": "dagilisek",
+    "score": 13,
+    "selftext": "The window is the Nov 18 close to the Nov 25 close, Home Depot rose 7%, Target 3.8%, Walmart 3.6% and Best Buy 2.3%. Amazon fell 8.7%.\n\nAmazon doesn't trade like a retailer anymore, it trades on AWS and AI spending so Black Friday sales numbers barely matter for the stock.\n\nEvery store-based retailer on the chart went up and the biggest online one fell 8%, that's not what it looks like when the market is trading Black Friday.",
     "subreddit": "StockMarket",
-    "created_utc": 1795710674,
-    "thumbnail": "https://preview.redd.it/ahgqhnzxez3i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=48ef4d5f17607f0af658c4ec2136b488ecd0435d",
+    "created_utc": 1795798167,
+    "thumbnail": "https://preview.redd.it/o3xem0sxp64i1.png?width=140&height=91&auto=webp&s=c78bafdec843b4dad8f4f54f3d6b424eaf7a963e",
     "top_comments": [],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
     "comments_summary_he": "אין תגובות משמעותיות למיזם זה.",
-    "dateString": "2026-11-27",
+    "dateString": "2026-11-28",
     "savedAt": {
-      "_seconds": 1795796838,
-      "_nanoseconds": 926000000
+      "_seconds": 1795879173,
+      "_nanoseconds": 838000000
     }
   },
   {
@@ -435,21 +274,182 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-11-28",
+    "savedAt": {
+      "_seconds": 1795879173,
+      "_nanoseconds": 339000000
+    }
+  },
+  {
+    "id": "1y81e98",
+    "title": "How good is an All Weather Portfolio?",
+    "url": "https://www.reddit.com/r/investing/comments/1y81e98/how_good_is_an_all_weather_portfolio/",
+    "author": "BikingThroughClouds",
+    "score": 19,
+    "selftext": "I’ve had a financial advisor for about ten years now and recently he was replaced with a new one (old one retired). The new guy wants me to go 100% stock since I’m in my 30s and he recommending common ETFs. My thoughts are if he’s going to actively manage this account and take 1% of my wealth just for throwing my money into ETFs I could just do it myself and save myself a bit of money. That being said I’ve been reading about various portfolio builds and the all weather portfolio seems good. What are your thoughts? Should a 30 something year old even be invested in bonds? What about international markets? I’m looking for any opinions on the matter",
+    "subreddit": "investing",
+    "created_utc": 1795913415,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "He is saying if you are 30 years old you need to focus on growing your wealth over the next 30 years not preserving it\n\nUnless you have 10 million already or something",
+        "score": 37,
+        "author": "SirGlass"
+      },
+      {
+        "body": "You sure you did you research? The All Weather Portfolio is good at preserving wealth and not growing it. 55% of the portfolio is in bonds.\n\nThe common rec these days it just go with a single diversified ETF like VT. ",
+        "score": 22,
+        "author": "syunz"
+      },
+      {
+        "body": "Your new advisor knows more than you. Honestly his advice will get you back the 1% that you are paying him relative to what you are suggesting. That said, no, its not really necessary to pay 1% to someone if you do know what you are doing.",
+        "score": 10,
+        "author": "Desert-Mushroom"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   },
   {
-    "id": "1y6xxvs",
-    "title": "Amazon fell 8.7% going into Black Friday while Walmart, Target and Home Depot rose",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y6xxvs/amazon_fell_87_going_into_black_friday_while/",
-    "author": "dagilisek",
-    "score": 13,
-    "selftext": "The window is the Nov 18 close to the Nov 25 close, Home Depot rose 7%, Target 3.8%, Walmart 3.6% and Best Buy 2.3%. Amazon fell 8.7%.\n\nAmazon doesn't trade like a retailer anymore, it trades on AWS and AI spending so Black Friday sales numbers barely matter for the stock.\n\nEvery store-based retailer on the chart went up and the biggest online one fell 8%, that's not what it looks like when the market is trading Black Friday.",
-    "subreddit": "StockMarket",
-    "created_utc": 1795798167,
-    "thumbnail": "https://preview.redd.it/o3xem0sxp64i1.png?width=140&height=91&auto=webp&s=c78bafdec843b4dad8f4f54f3d6b424eaf7a963e",
-    "top_comments": [],
+    "id": "1y86cyt",
+    "title": "Dealing with a $10 minimum broker commission on ETFs, how do people handle the fee drag?",
+    "url": "https://www.reddit.com/r/investing/comments/1y86cyt/dealing_with_a_10_minimum_broker_commission_on/",
+    "author": "Roahard",
+    "score": 16,
+    "selftext": "Im an international investor pretty new to ETFs, currently holding one global all-world ETF (US, developed, and emerging markets). My broker charges 0.17% with a $10 minimum per order and switching to a zero-commission broker isnt an option for me right now since this is already the cheapest one I have access to.\n\nI did the math and an order needs to be almost $5,900 just to hit that 0.17% rate, or at least $1,000-$2,000 so the $10 flat fee stays around 0.5% to 1%. Doing smaller monthly buys just burns too much on fees.\n\nFor anyone else dealing with flat minimum commissions like this, do people usually just stack cash and buy every few months once hitting the $1k-$2k+ mark? Or are there other ways to deal with it?",
+    "subreddit": "investing",
+    "created_utc": 1795928987,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Ouch, a $10 flat minimum on a 0.17% fund stings at small order sizes. Worth remembering the 0.5% is a one-off hit on that buy, not a yearly drag, so batching every 2-3 months at $2k costs you almost nothing across a long hold. Park the cash in something that pays interest while you stack it and the wait isn't wasted.",
+        "score": 24,
+        "author": "Expensive_Seaweed917"
+      },
+      {
+        "body": "This is not necessarily trivial for international investors, they may be limited as to options. *Most* US brokers will not deal with foreigners (or for that matter Americans living outside the US).\n\nIBKR is notable as a US broker that is available to people in a [very large number of countries,](https://www.interactivebrokers.com/en/accounts/open-account-country-list.php) that would be worth looking into. They used have a $10k minimum and $10/month minimum commissions for international accounts but they have also got rid of both of those and now it's $0 minimum and pay-as-you-go commissions (which are really tiny, $1 minimum).\n\nThe one thing international people may still run into with IBKR is getting the money into them though, depending where you are it may mean an international wire. They do have several local bank locations globally (UK, Germany/SEPA, Hong Kong, Singapore, Australia, Canada) and also now have a Wise integration, so you can send through that relatively cheaply.\n\nIt's certainly worth looking into, but the options are very limited for many international investors, it's a very different market to the US.",
+        "score": 7,
+        "author": "blorg"
+      },
+      {
+        "body": "No idea what options are available to you but if it's legitimately your cheapest broker than you need to make larger less frequent purchases like you already suggested.",
+        "score": 5,
+        "author": "MikeCheck_CE"
+      }
+    ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y7xmms",
+    "title": "Can I name my grandnephew as the beneficiary of a 529 account?",
+    "url": "https://www.reddit.com/r/investing/comments/1y7xmms/can_i_name_my_grandnephew_as_the_beneficiary_of_a/",
+    "author": "BayGelldawg",
+    "score": 14,
+    "selftext": "I have done google searches, read articles on investopedia and other sites, and consulted brokerage web pages, but I cannot find a direct answer to this question:\n\nCan I name my nephew's son as the beneficiary of a 529 account?\n\nAll I can find are articles about \\*changing\\* the beneficiary to a family member of the original beneficiary.\n\nThank you.",
+    "subreddit": "investing",
+    "created_utc": 1795902813,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Yeah. You Need his social security # though. ",
+        "score": 4,
+        "author": "macavity_is_a_dog"
+      },
+      {
+        "body": "It’s one’s sibling’s grandson. Perfectly legit relationship. ",
+        "score": 3,
+        "author": "McKnuckle_Brewery"
+      },
+      {
+        "body": "You're reading the wrong half of the articles. Open the account with him as the beneficiary from day one and you're fine, 26 USC 529 only puts the member-of-the-family limit on changes, not on the original designation. You could name a neighbor's kid. The catch is you're then locked in, since grandnephew isn't on the IRS family list and switching him off later to a grandchild would be a taxable distribution. Naming him from the start and keeping him there is the cheap way to do it.",
+        "score": 2,
+        "author": "ComprehensiveOven323"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y7hnh1",
+    "title": "Daily General Discussion and Advice Thread - November 28, 2026",
+    "url": "https://www.reddit.com/r/investing/comments/1y7hnh1/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 11,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "investing",
+    "created_utc": 1795856450,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "People say \"VOO and chill\", as in money in VOO + DCA is all you need. Is that really the best set-it-and-forget-it option when VTI/VXUS or VT exist? I've heard S&P 500 companies get revenue from international means anyway, so putting more money into VXUS/VT is not 100% necessary. Also, is there a reason people prefer Vanguard over Blackrock, I currently have money in IVV/ITOT. Thanks in advance.",
+        "score": 1,
+        "author": "Sea_Office_6482"
+      },
+      {
+        "body": "I've got 600k in savings. I've got no real investments like 100k in the market. I've got a 300k mortgage balance at 7.5%, should I just pay it off? I've got a condo with 80K on it at 5.25% as well. ",
+        "score": 1,
+        "author": "Prestigious-Fish6948"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y8a8sh",
+    "title": "Daily General Discussion and Advice Thread - November 29, 2026",
+    "url": "https://www.reddit.com/r/investing/comments/1y8a8sh/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 6,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "investing",
+    "created_utc": 1795942843,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "The risk tolerance question is close to useless. Everyone says they're fine with a drawdown until VTI drops 30% in a year and they're panic selling at the bottom.",
+        "score": 1,
+        "author": "Helpful-Practice-475"
+      },
+      {
+        "body": "Blackjack is a strange barometer for risk tolerance, with basic strategy the house edge is under 1%. Roulette would have made the point better.",
+        "score": 1,
+        "author": "Honest_Bumblebee9518"
+      },
+      {
+        "body": "La question du blackjack pour mesurer la tolérance au risque, c'est quand même le meilleur filtre du questionnaire. Ceux qui répondent oui sont à 3x de levier sur du Nvidia trois semaines plus tard.",
+        "score": 1,
+        "author": "East-Temporary-107"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y8d3so",
+    "title": "Daily General Discussion and Advice Thread - November 29, 2026",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1y8d3so/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 5,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\n​\n\nIf your question is \"I have $10,000, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer. .\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "StockMarket",
+    "created_utc": 1795953708,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "This makes sense.\n\nI have a lot of friends irl who ask for advice and they don't even have the basics down like :\n\n1) How many months of expenses so you have saved?\n\"I don't know how much I spend in a month\"\n\n2) \"Oh I also have this massive auto loan\"\n\nJeez.\n\nOnce I know they at least have the basics down that's when I move on to getting that extra money working based on their time horizon and risk tolerance.",
+        "score": 1,
+        "author": "footyfan92"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   }
 ];
