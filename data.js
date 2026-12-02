@@ -1,5 +1,36 @@
 window.dailyTrends = [
   {
+    "id": "1yai6p7",
+    "title": "Warren Buffett has passed away at the age of 96.",
+    "url": "https://www.reddit.com/r/investing/comments/1yai6p7/warren_buffett_has_passed_away_at_the_age_of_96/",
+    "author": "imoowhenipoo916",
+    "score": 1962,
+    "selftext": "Source: [https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus](https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus)",
+    "subreddit": "investing",
+    "created_utc": 1796166559,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Look up Swedish death cleaning. I’ve been unknowingly doing this since I was about 20",
+        "score": 4,
+        "author": "Lt_Bob_Hookstratten"
+      },
+      {
+        "body": "I dont understand your confusion. \n\nHow exactly is knowing the inevitability of death supposed to help anyone feel better about it?\n\nKnowing its coming isnt going to add any happiness to the equation.",
+        "score": 3,
+        "author": "Synaps4"
+      },
+      {
+        "body": "To people who are starving and need it, unlike you.",
+        "score": 3,
+        "author": "Synaps4"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
     "id": "1y8wo31",
     "title": "If AI breaks encryption will buying physical assets help?",
     "url": "https://www.reddit.com/r/investing/comments/1y8wo31/if_ai_breaks_encryption_will_buying_physical/",
@@ -12,208 +43,38 @@ window.dailyTrends = [
     "top_comments": [],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
-    "id": "1y8tqm4",
-    "title": "If Spacex acquires Tesla, does it automatically get into S&p500?",
-    "url": "https://www.reddit.com/r/investing/comments/1y8tqm4/if_spacex_acquires_tesla_does_it_automatically/",
-    "author": "ngnrngy",
-    "score": 128,
-    "selftext": "As rumors of a merger / acquisition have started I was wondering how it impacts ETFs that track S&P500. \n\n\\- Does SpaceX automatically get into S&p500? \n\n\\- if not, will ETFs tracking S&P500 like VOO hold Spacex briefly before divesting from it and rebalance? Or will they sell in pre-market on the day of acquisition? \n\n\\- Will it impact S&p500 drop in value if such a big market cap company leaves the index?",
-    "subreddit": "investing",
-    "created_utc": 1795997799,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "S&P wont take an IPO until one year after first trading day (so no).",
-        "score": 162,
-        "author": "Infamous_Ad8730"
-      },
-      {
-        "body": "This correct, except when it comes to a merger with the target in the S&P 500 and the acquirer not in the S&P 500. \n\nIt has discretion in this case. ",
-        "score": 118,
-        "author": "Halwin_Norry"
-      },
-      {
-        "body": "More like Tesla gets kicked out of sp500",
-        "score": 79,
-        "author": "CornerOne238"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y86cyt",
-    "title": "Dealing with a $10 minimum broker commission on ETFs, how do people handle the fee drag?",
-    "url": "https://www.reddit.com/r/investing/comments/1y86cyt/dealing_with_a_10_minimum_broker_commission_on/",
-    "author": "Roahard",
-    "score": 16,
-    "selftext": "Im an international investor pretty new to ETFs, currently holding one global all-world ETF (US, developed, and emerging markets). My broker charges 0.17% with a $10 minimum per order and switching to a zero-commission broker isnt an option for me right now since this is already the cheapest one I have access to.\n\nI did the math and an order needs to be almost $5,900 just to hit that 0.17% rate, or at least $1,000-$2,000 so the $10 flat fee stays around 0.5% to 1%. Doing smaller monthly buys just burns too much on fees.\n\nFor anyone else dealing with flat minimum commissions like this, do people usually just stack cash and buy every few months once hitting the $1k-$2k+ mark? Or are there other ways to deal with it?",
-    "subreddit": "investing",
-    "created_utc": 1795928987,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Ouch, a $10 flat minimum on a 0.17% fund stings at small order sizes. Worth remembering the 0.5% is a one-off hit on that buy, not a yearly drag, so batching every 2-3 months at $2k costs you almost nothing across a long hold. Park the cash in something that pays interest while you stack it and the wait isn't wasted.",
-        "score": 24,
-        "author": "Expensive_Seaweed917"
-      },
-      {
-        "body": "This is not necessarily trivial for international investors, they may be limited as to options. *Most* US brokers will not deal with foreigners (or for that matter Americans living outside the US).\n\nIBKR is notable as a US broker that is available to people in a [very large number of countries,](https://www.interactivebrokers.com/en/accounts/open-account-country-list.php) that would be worth looking into. They used have a $10k minimum and $10/month minimum commissions for international accounts but they have also got rid of both of those and now it's $0 minimum and pay-as-you-go commissions (which are really tiny, $1 minimum).\n\nThe one thing international people may still run into with IBKR is getting the money into them though, depending where you are it may mean an international wire. They do have several local bank locations globally (UK, Germany/SEPA, Hong Kong, Singapore, Australia, Canada) and also now have a Wise integration, so you can send through that relatively cheaply.\n\nIt's certainly worth looking into, but the options are very limited for many international investors, it's a very different market to the US.",
-        "score": 7,
-        "author": "blorg"
-      },
-      {
-        "body": "No idea what options are available to you but if it's legitimately your cheapest broker than you need to make larger less frequent purchases like you already suggested.",
-        "score": 5,
-        "author": "MikeCheck_CE"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-29",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה.",
+    "dateString": "2026-11-30",
     "savedAt": {
-      "_seconds": 1795965720,
-      "_nanoseconds": 899000000
+      "_seconds": 1796064737,
+      "_nanoseconds": 382000000
     }
   },
   {
-    "id": "1y81e98",
-    "title": "How good is an All Weather Portfolio?",
-    "url": "https://www.reddit.com/r/investing/comments/1y81e98/how_good_is_an_all_weather_portfolio/",
-    "author": "BikingThroughClouds",
-    "score": 19,
-    "selftext": "I’ve had a financial advisor for about ten years now and recently he was replaced with a new one (old one retired). The new guy wants me to go 100% stock since I’m in my 30s and he recommending common ETFs. My thoughts are if he’s going to actively manage this account and take 1% of my wealth just for throwing my money into ETFs I could just do it myself and save myself a bit of money. That being said I’ve been reading about various portfolio builds and the all weather portfolio seems good. What are your thoughts? Should a 30 something year old even be invested in bonds? What about international markets? I’m looking for any opinions on the matter",
+    "id": "1ya3xs0",
+    "title": "Hard to trust this bounce with yields near 5% and almost no AI profit proof",
+    "url": "https://www.reddit.com/r/investing/comments/1ya3xs0/hard_to_trust_this_bounce_with_yields_near_5_and/",
+    "author": "supplykatusa",
+    "score": 78,
+    "selftext": "A lot of this rebound looks mechanical. Systematic funds like CTA already sold most of their positions over the fall, so once that forced selling dried up, stock bounced easily.\n\nBeyond that, not much changed. strong holiday spending keeps long-term yields around 5%, and options traders are still paying up for crash protection even after headline volatility dropped.\n\nIn my opinion the biggest hole is still AI. On Q3 calls, 68% of S&P 500 companies talked about AI, while only 3% put an actual number on how it helped earnings. Jobs and the Fed next week will test yields fast, and the AI match will take even longer.\n\nAny one spotted companies outside the chipmakers actually showing real AI profit grwoth on the bottom line this quarter?",
     "subreddit": "investing",
-    "created_utc": 1795913415,
+    "created_utc": 1796133430,
     "thumbnail": "self",
     "top_comments": [
       {
-        "body": "He is saying if you are 30 years old you need to focus on growing your wealth over the next 30 years not preserving it\n\nUnless you have 10 million already or something",
-        "score": 37,
-        "author": "SirGlass"
-      },
-      {
-        "body": "You sure you did you research? The All Weather Portfolio is good at preserving wealth and not growing it. 55% of the portfolio is in bonds.\n\nThe common rec these days it just go with a single diversified ETF like VT. ",
-        "score": 22,
-        "author": "syunz"
-      },
-      {
-        "body": "Your new advisor knows more than you. Honestly his advice will get you back the 1% that you are paying him relative to what you are suggesting. That said, no, its not really necessary to pay 1% to someone if you do know what you are doing.",
-        "score": 10,
-        "author": "Desert-Mushroom"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-29",
-    "savedAt": {
-      "_seconds": 1795965720,
-      "_nanoseconds": 294000000
-    }
-  },
-  {
-    "id": "1y7xmms",
-    "title": "Can I name my grandnephew as the beneficiary of a 529 account?",
-    "url": "https://www.reddit.com/r/investing/comments/1y7xmms/can_i_name_my_grandnephew_as_the_beneficiary_of_a/",
-    "author": "BayGelldawg",
-    "score": 14,
-    "selftext": "I have done google searches, read articles on investopedia and other sites, and consulted brokerage web pages, but I cannot find a direct answer to this question:\n\nCan I name my nephew's son as the beneficiary of a 529 account?\n\nAll I can find are articles about \\*changing\\* the beneficiary to a family member of the original beneficiary.\n\nThank you.",
-    "subreddit": "investing",
-    "created_utc": 1795902813,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Yeah. You Need his social security # though. ",
+        "body": "Like I said, if it stalls the path forward is somewhat clear. If it progresses a lot further, which I anticipate, then everything is up for grabs. For instance, it’s likely to crack bitcoin, lead to a mountain of new drugs, and greatly devalue white collar jobs.",
         "score": 4,
-        "author": "macavity_is_a_dog"
+        "author": "efisk666"
       },
       {
-        "body": "It’s one’s sibling’s grandson. Perfectly legit relationship. ",
-        "score": 3,
-        "author": "McKnuckle_Brewery"
+        "body": "The tech is cool but the ONLY reason it has value is speculation on the currency, average person investing in it doesn't give two shits about the underlying tech. \n\nAnd imo no private company is gonna use crypto to store receipts and mortgages etc on a chain they don't fully control anyway at which point it's just a glorified database.",
+        "score": 4,
+        "author": "Crecket"
       },
       {
-        "body": "You're reading the wrong half of the articles. Open the account with him as the beneficiary from day one and you're fine, 26 USC 529 only puts the member-of-the-family limit on changes, not on the original designation. You could name a neighbor's kid. The catch is you're then locked in, since grandnephew isn't on the IRS family list and switching him off later to a grandchild would be a taxable distribution. Naming him from the start and keeping him there is the cheap way to do it.",
-        "score": 2,
-        "author": "ComprehensiveOven323"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-29",
-    "savedAt": {
-      "_seconds": 1795965721,
-      "_nanoseconds": 494000000
-    }
-  },
-  {
-    "id": "1y8a8sh",
-    "title": "Daily General Discussion and Advice Thread - November 29, 2026",
-    "url": "https://www.reddit.com/r/investing/comments/1y8a8sh/daily_general_discussion_and_advice_thread/",
-    "author": "AutoModerator",
-    "score": 6,
-    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
-    "subreddit": "investing",
-    "created_utc": 1795942843,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "The risk tolerance question is close to useless. Everyone says they're fine with a drawdown until VTI drops 30% in a year and they're panic selling at the bottom.",
-        "score": 1,
-        "author": "Helpful-Practice-475"
-      },
-      {
-        "body": "Blackjack is a strange barometer for risk tolerance, with basic strategy the house edge is under 1%. Roulette would have made the point better.",
-        "score": 1,
-        "author": "Honest_Bumblebee9518"
-      },
-      {
-        "body": "La question du blackjack pour mesurer la tolérance au risque, c'est quand même le meilleur filtre du questionnaire. Ceux qui répondent oui sont à 3x de levier sur du Nvidia trois semaines plus tard.",
-        "score": 1,
-        "author": "East-Temporary-107"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-29",
-    "savedAt": {
-      "_seconds": 1795965722,
-      "_nanoseconds": 676000000
-    }
-  },
-  {
-    "id": "1y8urrk",
-    "title": "New updates to Google Finance portfolio tracker",
-    "url": "https://www.reddit.com/r/investing/comments/1y8urrk/new_updates_to_google_finance_portfolio_tracker/",
-    "author": "Creative-Question538",
-    "score": 13,
-    "selftext": "The \"new\" feature here is their \"Insights\" tab, which gives you allocation and other kinds of analyses. Good lord. Every time I check the tab it gives me a different bond allocation ranging from 14% to 26%. Thanks, Gemini. Anyone use Google Finance as a portfolio tracker? I like the design, but apparently allocation report cannot be trusted? Any other suggestions for free portfolio trackers that offer reliable asset and regional allocations?",
-    "subreddit": "investing",
-    "created_utc": 1796000734,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Yahoo finance, although I'm not it does regional allocations.",
-        "score": 3,
-        "author": "zestypov2"
-      },
-      {
-        "body": "You can sanity-check the bond number with the fund fact sheets. If a balanced fund is 20% of the account and the fund is 40% bonds, that’s 8 percentage points right there. Add those up across your funds and you’ve got something to check the tracker against.",
-        "score": 2,
-        "author": "Any-Purchase4691"
-      },
-      {
-        "body": "What is a regional allocation? Look and feel, I dropped Yahoo for Google ",
-        "score": 2,
-        "author": "ExpressResearch9514"
+        "body": "What's unclear? Hundreds of millions of people use it every day.  It could progress none and still be useful ",
+        "score": 4,
+        "author": "cosmic_backlash"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
@@ -249,43 +110,84 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y8d3so",
-    "title": "Daily General Discussion and Advice Thread - November 29, 2026",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y8d3so/daily_general_discussion_and_advice_thread/",
-    "author": "AutoModerator",
-    "score": 5,
-    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\n​\n\nIf your question is \"I have $10,000, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer. .\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
-    "subreddit": "StockMarket",
-    "created_utc": 1795953708,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "This makes sense.\n\nI have a lot of friends irl who ask for advice and they don't even have the basics down like :\n\n1) How many months of expenses so you have saved?\n\"I don't know how much I spend in a month\"\n\n2) \"Oh I also have this massive auto loan\"\n\nJeez.\n\nOnce I know they at least have the basics down that's when I move on to getting that extra money working based on their time horizon and risk tolerance.",
-        "score": 1,
-        "author": "footyfan92"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-11-29",
+    "dateString": "2026-11-30",
     "savedAt": {
-      "_seconds": 1795965723,
-      "_nanoseconds": 279000000
+      "_seconds": 1796064740,
+      "_nanoseconds": 169000000
     }
   },
   {
-    "id": "1y7tnhr",
-    "title": "How does NetEase's one-day 17.6% drop in Hong Kong read against an 8.3% quarter-over-quarter fall in games revenue?",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y7tnhr/how_does_neteases_oneday_176_drop_in_hong_kong/",
-    "author": "Tricky-Guide-3421",
-    "score": 5,
-    "selftext": "A 17.6% decline in NetEase's Hong Kong shares on the first trading session after the unaudited third-quarter results came with games revenue about 8.3% below the second quarter, derived from the filing's segment table. The company said the sequential decrease was primarily due to lower net revenues from certain self-developed games. That leaves two ways to read the drop: an outsized reaction to one soft quarter, or the market repricing NetEase's product cycle.\n\nI checked the timing: NetEase released its third-quarter numbers on November 19 after trading in Hong Kong had ended, so the HK$186.90 close that day was still a pre-results price. The ADSs in New York traded on the numbers first, closing down 11.39% on November 19. Those one-day drops can't be compared directly given the different windows, and with the Hang Seng Tech Index down 3.78% on November 20, not all of the Hong Kong decline was a response to the results.\n\nGross profit rose 4.8% year over year while net revenues fell 1.8%, lifted by lower cost of revenues that the company attributed mainly to lower revenue-sharing costs. Net cash at September 30 was about 175.2 billion yuan. I stacked the third-quarter per-ordinary-share dividend of US$0.117 against the second quarter's US$0.096. A year earlier the figure was US$0.114 per share; whether to pay one in any quarter, and how much, rests with the board, based on operations and earnings, cash flow, financial condition and other relevant factors.\n\nThe only upcoming title with a launch date in the November 19 filing is Ananta, scheduled for a multiplatform global launch on January 15, 2027. One quarter's numbers can't separate the two readings, but the games revenue line in the first full quarter after Ananta goes live might. Was that 17.6% the market pricing a single quarter's games revenue, or NetEase's product cycle?\n\nNetEase shows up in CNQQ's detailed holdings dated November 24 on the issuer's website, as Hong Kong shares worth about 2.55% of net assets. Those holdings extend to A shares traded in Shanghai and Shenzhen. CQQQ is based on the FTSE China Incl A 25% Technology Capped Index.",
-    "subreddit": "StockMarket",
-    "created_utc": 1795892432,
+    "id": "1yabmd4",
+    "title": "Children’s Trump Account?",
+    "url": "https://www.reddit.com/r/investing/comments/1yabmd4/childrens_trump_account/",
+    "author": "Randumb-Pers0n",
+    "score": 48,
+    "selftext": "I am not asking for any political banter here. I don’t care if you dislike or like the current American administration. That is not what this discussion is about so please keep everything civil.\n\nI am speaking strictly finances. Is it beneficial to enroll your children for the Trump investment account? Is there any catch that I should be aware of because I have three children who would qualify. Two would qualify for the $250 and one would qualify for the thousand dollars.",
+    "subreddit": "investing",
+    "created_utc": 1796151062,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "They’re replying specifically to OP who asked about the $1000 for one child and $250 for 2 others. So $1500 total. ",
+        "score": 4,
+        "author": "HardInThought"
+      },
+      {
+        "body": "I do not care for trump and i vote blue. But its free money.\n\nThe irony is not lost on me that the downvotes are coming from people who clamor for universal basic income, yet are offended by government handout lol",
+        "score": 3,
+        "author": "thekingofcrash7"
+      },
+      {
+        "body": "I hold a PhD and a very high level job and it 110% paid off for me. Education is good when it’s viewed as an investment in yourself rather than a fun 4 years to study something that you think is cool\n\nMy son would need a PhD unless he just wanted to be a secretary",
+        "score": 2,
+        "author": "Consistent_Laziness"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y9sz9y",
+    "title": "ETF + HYSA buffer for kids private school",
+    "url": "https://www.reddit.com/r/investing/comments/1y9sz9y/etf_hysa_buffer_for_kids_private_school/",
+    "author": "jefftak7",
+    "score": 25,
+    "selftext": "Have a lump sum of 450k to start for 2 kids private schools K-12 at \\~26k/yr per kid, 2 years apart set to start in 2 years. \n\nMy initial plan was 130k in HYSA (\\~3.9%) the rest in VOO/VXUS 70/30. Thinking HYSA can carry about 2.5 years of a down market. Spoke to my guy at LPL and he agreed this is the best plan but am having second thoughts (obviously he stands to benefit here). Is this too risky given time horizon? ",
+    "subreddit": "investing",
+    "created_utc": 1796096882,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Wouldn’t you get a better return from a govt bond?",
+        "score": 12,
+        "author": "rockforahead"
+      },
+      {
+        "body": "Can't you use a 529 to reduce tax from the gains on the investment over next 12 years?",
+        "score": 8,
+        "author": "atanincrediblerate"
+      },
+      {
+        "body": "The thing that you have to decide is the risk that you are willing to tolerate. There isn't a unified solution here. People can disagree all they want but it's your mental health on the line in the end. The extra profits might not worth the extra stress each headline of \"market crash\" is going to bring if you are to exposed.\n\nGov bonds (4.5 - 5 %) seem to be a better option than HYSA. If US gov defaults, I doubt your saving account wouldn't be impacted. If you want to diversify you can also look at EURO gov bonds since they are decent returns (3-5%) and it's a good hedge against potential US ramping inflation (currency exchange would be favorable if dollar is devalued but that's only in the event where EURO doesn't do the same).\n\n30% of portofolio in bonds is reasonable in my opinion (again, with premise of my first paragraph). However, I think VOO is exposed to a single industry (AI) more than historical levels. Hence the \"diversification\" part of VOO is questionable. That's not necesarily bad as long as you understand that the underlying idea of VOO is not the same as it was 5 or 10 years ago.\n\nAfter bonds I would probably go 50/30/10/10 , VOO/VXUS/Hedge1/Hedge2. The 2 hedges would be something to defend against an AI downturn (which will hit VOO pretty hard and VXUS moderately). An ETF in health or agriculture would probably be good defensive options. ETFs with premium dividends are also a good bet since most of them are not tech related; but rather broad consumer. And you also have EU / ASIA ETF. EU investments are still relatively low as far as AI is concerned; so less blast radius there.\n\nIf everything goes well (no financial crysis), then most likely VOO will outperform pretty much any other index. You just have to decide how much you want to hedge against it.",
+        "score": 4,
+        "author": "WanWhiteWolf"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y9qyex",
+    "title": "Lump sum vs. averaging in when deploying a large cash position into an international ETF?",
+    "url": "https://www.reddit.com/r/investing/comments/1y9qyex/lump_sum_vs_averaging_in_when_deploying_a_large/",
+    "author": "Roahard",
+    "score": 21,
+    "selftext": "Put about 24% of a long-term cash position into a broad international ETF last week, leaving roughly 76% still in cash. \n\nLooking at how people generally approach deploying the rest of a lump sum once they've already made an initial buy. \n\nOn paper, putting the remaining 76% in immediately has the higher expected return, whereas splitting it over a few months reduces short-term regret if there's a pullback right after buying. \n\nFor those who have deployed a sizable cash position before, did you put the rest in all at once after the first buy, or space it out over a few months? ",
+    "subreddit": "investing",
+    "created_utc": 1796091074,
     "thumbnail": "self",
     "top_comments": [],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
@@ -293,28 +195,28 @@ window.dailyTrends = [
     "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
   },
   {
-    "id": "1y8vwjg",
-    "title": "Workday touted 3x AI ACV and 31.4% non-GAAP margins, yet Q3 GAAP net income fell 6%, Q4 subscription growth slows to 10%, and 9M buybacks ran at 2x FCF",
-    "url": "https://www.reddit.com/r/investing/comments/1y8vwjg/workday_touted_3x_ai_acv_and_314_nongaap_margins/",
+    "id": "1y9oes3",
+    "title": "Autodesk's Q3 GAAP EPS jumped 67.5%, yet pretax income rose 11.8%, $268M in one-time tax benefits lift H2, total RPO slowed to 3%, and goodwill is now 51% of assets",
+    "url": "https://www.reddit.com/r/investing/comments/1y9oes3/autodesks_q3_gaap_eps_jumped_675_yet_pretax/",
     "author": "filingdelta",
-    "score": 3,
-    "selftext": "Workday (WDAY) filed its Q3 FY27 Form 8-K and Form 10-Q on Nov 24, 2026. The headline numbers look strong on the surface: subscription revenue rose 12.8% YoY to $2.532B, management highlighted nearly $150M in new AI ACV (more than 3x a year ago), non-GAAP operating margin reached 31.4%, and full-year subscription revenue guidance was raised to $9.958B (+13%).\n\nWalking through the actual GAAP statements, cash flow statement, and backlog lines shows a sharper tension underneath.\n\n1. GAAP net income fell 6% while non-GAAP EPS jumped 21.6%\n\nNon-GAAP diluted EPS rose from $2.32 to $2.82 (+21.6%). GAAP net income went the other way, dropping 6.0% YoY from $252M to $237M. GAAP diluted EPS still ticked up two cents ($0.96 vs $0.94) only because diluted share count dropped 8.4% YoY (246.0M vs 268.6M).\n\nTwo things drive that gap:\n\n\\- Share-based compensation: Q3 GAAP operating margin was 12.1% ($329M) vs 31.4% non-GAAP ($850M), a 19.3-point spread. Total Q3 SBC was $429M (up 14.1% YoY, 15.9% of total revenue, and $1.71/sh in the non-GAAP bridge excluding $8M in restructuring).\n\n\\- Other income vanished: GAAP operating income actually rose 27% YoY ($329M vs $259M, even with $51M of restructuring), but Other income, net dropped from $79M last year to $1M this quarter as cash/securities were spent and debt rose.\n\nAlso worth noting from footnote (3) of the reconciliation table: 9M GAAP net income ($1.091B vs $548M) includes a one-time $374M deferred tax benefit from an internal IP transfer.\n\n2. Buybacks ran at over 2x FCF, supported by $2.5B of new debt\n\nIn the first nine months of FY27, Workday generated $1.950B in operating cash flow and $183M in CapEx, or $1.767B in FCF (+13.3% YoY). Over the same nine months, it spent $3.674B on share repurchases plus $423M on cash taxes for net share settlement of employee equity awards ($4.097B total equity outflow, or 2.3x 9M FCF). Nine-month SBC alone was $1.300B (73.6% of FCF).\n\nIn Q3, Workday issued $2.5B of senior notes ($2.477B net proceeds). Total debt rose from $2.987B (Jan 31, 2026) to $5.462B (Oct 31, 2026), including $999M now classified as current debt, while stockholders' equity fell from $7.805B to $6.275B.\n\n3. AI ACV is accelerating, but total subscription growth is slowing to 10%\n\nNearly $150M of new AI ACV and 2,200+ core customers buying at least one AI product (+25% QoQ) are encouraging adoption signals. Against a \\~$10B subscription base, though, top-line growth is still stepping down:\n\n\\- Q2 FY27 subscription revenue growth: +13.9%\n\n\\- Q3 FY27 subscription revenue growth: +12.8% ($2.532B)\n\n\\- Q4 FY27 subscription revenue guide: $2.600B (+10% YoY)\n\n\\- Total subscription backlog: $27.548B (+6.1% YoY), trailing 12-month backlog (+12.3% to $9.216B).\n\nCounter-evidence (what actually looks solid in the filing):\n\n\\- GAAP operating leverage is improving: GAAP operating income rose 27% YoY to $329M (12.1% vs 10.7% margin) despite $51M of Q3 restructuring.\n\n\\- Share count is genuinely falling: unlike many software peers whose buybacks only offset dilution, diluted shares are down 8.4% YoY.\n\n\\- Net cash is still roughly neutral: cash and marketable securities totaled $5.643B at quarter-end vs $5.462B in total debt.\n\nWhat to check in Q4 FY27:\n\n1. Whether Q4 subscription revenue clears the 10% guide ($2.600B) and whether initial FY28 guidance holds double digits.\n\n2. Whether total subscription backlog re-accelerates above 6.1% or reflects shorter contract lengths.\n\n3. Whether buybacks slow back toward FCF with $999M of debt moving into current liabilities.\n\n\n\nNot investment advice. Curious how enterprise SaaS holders view debt-funded buybacks when SBC is still \\~16% of revenue and top-line growth is approaching 10%.",
+    "score": 19,
+    "selftext": "Autodesk (ADSK) filed its Q3 FY27 Form 8-K on Nov 24 and Form 10-Q on Nov 25, 2026. On the surface, it reads like a clean beat-and-raise: revenue rose 17% YoY (14% constant currency) to $2.160B, GAAP diluted EPS surged 67.5% to $2.68 (up $1.08), non-GAAP operating margin hit 39%, and full-year FY27 revenue and billings guidance moved up.\n\nDigging into the tax footnotes, backlog lines, and balance sheet shows three important caveats behind the headline jump.\n\n1. The 67.5% GAAP EPS surge is tax-driven, with another $163M baked into Q4\n\nGAAP diluted EPS jumped 67.5% ($2.68 vs $1.60), but GAAP pretax income only grew 11.8% ($523M vs $468M). The difference came from the tax line flipping from a $125M tax expense last year to a $40M tax benefit this quarter (a $165M swing).\n\nFootnote (2) under Business Outlook lays out the math:\n\n\\- Q3 FY27 GAAP income taxes included an approximately $105M discrete benefit from an approved change in the tax treatment of certain non-U.S. R&D costs.\n\n\\- Q4 FY27 GAAP EPS guidance ($2.64-$3.02) already assumes another \\~$163M discrete tax benefit from the release of certain tax reserves.\n\nThat is \\~$268M of one-time tax windfalls in H2 FY27 alone (about $1.28/sh on 210M diluted shares). Management excludes both from non-GAAP EPS ($3.20 in Q3, +19.9%; $3.21-$3.26 guided for Q4) and FCF, which is why GAAP EPS looks far more explosive than underlying pretax earnings.\n\n2. Total RPO slowed to 3% and unbilled deferred revenue fell 4%\n\nAgainst 17% reported revenue growth (which includes MaintainX), forward contract metrics grew much more slowly:\n\n\\- Billings: $2.070B (+12% YoY, trailing revenue by 5 points)\n\n\\- Current RPO: $5.302B (+10% YoY)\n\n\\- Total RPO: $7.592B (+3% YoY)\n\n\\- Unbilled deferred revenue: $3.361B (-4% YoY)\n\nManagement notes in Footnote (1) that reducing multi-year contract discounts (and winding down multi-year Maintenance-to-Subscription renewals) temporarily weighs on unbilled deferred revenue and RPO while improving long-term price realization. That is a reasonable mechanical explanation, though it reduces multi-year contracted visibility at the same time revenue is getting an acquisition lift.\n\n3. MaintainX flipped the balance sheet to $2.57B net debt, with goodwill at 51% of total assets\n\nIn the first nine months of FY27, Autodesk spent $3.584B cash on business combinations (net of cash acquired), plus $1.251B on buybacks and $189M in RSU net share settlement taxes, against $1.942B of 9M FCF ($1.986B CFO less $44M CapEx).\n\nFrom Jan 31, 2026 to Oct 31, 2026:\n\n\\- Cash and marketable securities (current + long-term) fell from $2.973B to $1.901B.\n\n\\- Total debt rose from $2.483B to $4.469B, including $993M in short-term commercial paper and $499M in current long-term notes ($1.492B due within 12 months). Q3 interest and other (loss) income, net went from -$2M to -$28M.\n\n\\- Goodwill jumped 73% from $4.295B to $7.445B, now 51.2% of total assets ($14.539B) -- or 57.8% including $957M in net intangibles.\n\nCounter-evidence (what actually looks strong in the filing):\n\n\\- FCF is growing fast: 9M FCF rose 35% YoY to $1.942B ($505M in Q3, +17% YoY), and FY27 FCF is guided to $2.725B-$2.750B -- enough to clear the $1.492B in near-term debt quickly if buybacks slow.\n\n\\- SBC is actually shrinking: 9M SBC fell 13.5% YoY from $607M to $525M (8.6% of 9M revenue, much cleaner than most large-cap SaaS peers).\n\n\\- Core operating results are solid: AEC revenue grew 19% (17% cc) to $1.097B, and GAAP operating income rose 17.2% YoY to $551M (26% GAAP margin).\n\nWhat to check in Q4 FY27:\n\n1. Whether billings re-accelerate and total RPO stabilizes above 3% once the multi-year discount changes lap.\n\n2. Whether Autodesk uses its \\~$2.7B annual FCF to pay down the $993M commercial paper and $499M current notes rather than maintaining a $1.25B/9M buyback pace.\n\n3. What normalized GAAP EPS growth looks like in FY28 once the \\~$268M of H2 discrete tax benefits roll off.\n\n\n\nNot investment advice. Curious how ADSK holders view the MaintainX debt/goodwill step-up and the 3% RPO number alongside the strong FCF and falling SBC.\n\n",
     "subreddit": "investing",
-    "created_utc": 1796004076,
+    "created_utc": 1796083936,
     "thumbnail": "self",
     "top_comments": [
       {
-        "body": "You claim 9M buybacks ran at 2x FCF but neither the buyback total nor the FCF figure appears anywhere in the post. Also $1,091B of 9M net income would be a hell of a quarter for a company with a $27B backlog.",
-        "score": 2,
-        "author": "Swimming_Type_1676"
-      },
-      {
-        "body": "Spot-on framing -- separating business quality from capital allocation is the exact right split here. Subtracting $1.300B of 9M SBC from $1.767B of FCF leaves $467M, so $3.674B in buybacks is nearly 7.9x true owner cash flow (and that is before counting the $423M in cash taxes paid on RSU net share settlements).\n\nLike you said, the core business still holds up on margins, retention, and roughly net-neutral cash vs. debt, which is why it looks very different from a stressed hardware name. The risk is purely multiple compression if initial FY28 guidance slips into high single digits right as debt-funded buybacks have to cool down.",
+        "body": "This is why I skip EPS, one tax benefit can make it jump. I read free cash instead, and that part looks strong. Debt is the check Autodesk fails for me. It went from $2.5B to about $4.5B in nine months with MaintainX. I don't bend my rules for a good business. I'd wait for the annual report and see if that comes down.",
         "score": 1,
-        "author": "filingdelta"
+        "author": "JHgrandgerard"
       },
       {
-        "body": "Great point, and the P&L is already giving a preview. Other income, net dropped from $79M a year ago to just $1M in Q3 even before a full quarter of the October notes ran through.\n\nOne wrinkle to watch on FCF per share specifically: GAAP interest expense will reflect the full quarterly run-rate starting in Q4, while actual cash interest on senior notes usually hits operating cash flow on semi-annual coupon dates rather than smoothly each quarter. Either way, layering \\~$150M+ of annual cash interest on top of a $999M current debt maturity and 10% Q4 subscription growth raises the bar for FCF-per-share expansion once the buyback tailwind slows.",
+        "body": "Great breakdown. This is a textbook example of why trailing GAAP P/E screeners get fooled for the next four quarters. Until that discrete tax benefit rolls off the LTM numbers, ADSK is going to look artificially cheaper on every standard screener than its actual pretax earnings power justifies. Pretax income +11.8% alongside RPO slowing to 3% tells a very different story than the headline +67.5% EPS print.",
+        "score": 1,
+        "author": "filingtrace_dev"
+      },
+      {
+        "body": "Really sharp accounting pushback -- all four points are well taken.\n\n1. Separating the two tax items: fair point that lumping the $105M non-U.S. R&D tax treatment change with the $163M Q4 reserve release oversimplifies FY28 normalization. The reserve release is clearly one-off, while any ongoing rate benefit from the R&D change depends on how much was a retroactive catch-up vs. recurring. Notably, management strips both out of non-GAAP EPS (-$0.84/sh in Q3, -$0.76 to -$0.84/sh in Q4, and -$1.90 to -$1.98/sh for FY27), which is why non-GAAP EPS (+19.9% in Q3) is the cleaner baseline until FY28 tax guidance arrives.\n\n2. RPO duration: spot-on. Current RPO ($5.302B, +10% YoY) is now 69.8% of total RPO ($7.592B, +3%), while unbilled deferred fell 4% ($3.361B) -- which backs up your point that average remaining duration is shortening as multi-year discounts roll off. Watching whether billings (+12% in Q3) hold up into Q4 is the cleaner demand check.\n\n3. SBC run-rate: agreed on not taking the 9M -13.5% dip at face value. In the non-GAAP bridge, Q3 SBC was still $0.89/sh (9% of revenue) and Q4 guidance implies $0.86-$0.93/sh ($3.34-$3.41/sh or 8%-9% for FY27), which is a much better anchor for ongoing dilution than the 9M YoY change alone.\n\n4. Balance sheet: completely agree on liquidity -- $2.725B-$2.750B of guided FY27 FCF makes the $1.49B of near-term debt ($993M commercial paper + $499M current notes) manageable as long as buybacks ($1.25B in 9M) step down while MaintainX is integrated.\n\n",
         "score": 1,
         "author": "filingdelta"
       }
@@ -324,19 +226,123 @@ window.dailyTrends = [
     "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   },
   {
-    "id": "1y90j24",
-    "title": "Moronic Monday - November 30, 2026 - Your Weekly Questions Thread",
-    "url": "https://www.reddit.com/r/finance/comments/1y90j24/moronic_monday_november_30_2026_your_weekly/",
-    "author": "AutoModerator",
-    "score": 2,
-    "selftext": "This is your safe place for questions on financial careers, homework problems and finance in general. No question in the finance domain is unwelcome.\n\nReplies are expected to be constructive and civil.\n\nAny questions about your *personal* finances belong in r/PersonalFinance, and career-seekers are encouraged to also visit r/FinancialCareers.",
-    "subreddit": "finance",
-    "created_utc": 1796018473,
-    "thumbnail": "self",
-    "top_comments": [],
+    "id": "1ya25sg",
+    "title": "We made it through November. What are we expecting from December?",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1ya25sg/we_made_it_through_november_what_are_we_expecting/",
+    "author": "RalphKiel",
+    "score": 13,
+    "selftext": "November is officially behind us, and it wasn't exactly a great month for the major indexes. SPY finished down 3.02%, QQQ lost 4.68%, and IWM held up a little better at -2.05%.\n\nNow we're heading into December with a pretty busy first week. ISM, JOLTS, ADP, and Friday's jobs report could all shift expectations around the Fed. We also have MRVL, CRM, and SNOW earnings, which should give us a closer look at how parts of the tech sector are holding up.\n\nI've been looking at three possible approaches for December: following the broader index trends, watching how the market reacts to economic data, or just sticking with longer-term ETF positions.\n\nThe November pullback makes things tempting, especially in tech, but I'm not convinced we're out of the woods yet. A few strong green days wouldn't necessarily mean the trend has reversed. \n\nWhat do you guys think? Are we setting up for a year-end rally, or could December bring another round of selling?",
+    "subreddit": "StockMarket",
+    "created_utc": 1796128397,
+    "thumbnail": "https://preview.redd.it/xsq2kkfkxx4i1.png?width=140&height=93&auto=webp&s=1b76b6a77c34ba71d3055aef5957d2aab505c377",
+    "top_comments": [
+      {
+        "body": "I'd skip the seasonality and just watch whether the November damage turns into a base or a lower high. On QQQ the weekly level I keep coming back to is around 637. As long as price stays above it, this still reads like a reset inside an uptrend rather than distribution. A weekly close under it changes that. Data week reactions are mostly noise to me unless they push price through a level like that and it stays there.",
+        "score": 1,
+        "author": "TradeTherapyLLC"
+      },
+      {
+        "body": "I checked the narrow version of the question: does a down November tell us much about December? Using month-end closing prices (excluding distributions) from 2016 through 2025, December was positive 6 out of 10 times for SPY, 7 for QQQ and 5 for IWM.\n\n\n\nOnce I filtered each ETF to its own down Novembers, there was just one case for SPY and IWM, both in 2021, and both rose in December. QQQ had two: December 2018 fell 8.92% and December 2025 fell 0.80%. That's a tiny sample even before accounting for the funds moving together. To compare your trend-following idea with holding, I'd fix the rule and execution timing first and compare both on the same dates, with trading costs. The November sign alone doesn't give much to go on.",
+        "score": 0,
+        "author": "Prior_Bat5628"
+      }
+    ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ya5y9y",
+    "title": "Do ETF's move up and down based on buying and selling?",
+    "url": "https://www.reddit.com/r/investing/comments/1ya5y9y/do_etfs_move_up_and_down_based_on_buying_and/",
+    "author": "Fernando_Abramowitz",
+    "score": 9,
+    "selftext": "Do ETF's move up and down based on buying and selling of the ETF, or does their price fluctuate based on prices of the stocks they hold? I ask because there are many ETF's that are new or relatively unknown or unpopular and have almost no trading volume. So if no one is buying and selling, how does the price change?",
+    "subreddit": "investing",
+    "created_utc": 1796138297,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "So basically the answer is no. (In the exact way the OP asked). ",
+        "score": 19,
+        "author": "NkKouros"
+      },
+      {
+        "body": "Yes. Google \"authorized participants\". They are special traders whose job it is to keep the price of an ETF (which goes up/down based on buyers/sellers) in line with the value of what is actually in the basket. ",
+        "score": 17,
+        "author": "Oh_he_steal"
+      },
+      {
+        "body": "It’s basically a mix. First there ist just the normal price that is calculated by buy and sell of the ETF. Then there are basically the authorized participants. They have some kind of arbitrage deal they can execute to profit from ETF prices that are to far away from the price of the stocks in this ETF. In simple terms, when the ETF prices is to high the authorized participants can buy all the stocks in the ETF, can trade them in for a new ETF-share and sell that immediately with profit. It also works the other way around. If the ETF price is to low the can buy the ETF-share and demand to get the stocks in the ETF to the sell all the single stocks again with profit.\n\nSo it’s a mix of both.",
+        "score": 8,
+        "author": "icedarkmatter"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y9i1ah",
+    "title": "£60k in Commonwealth Bank of Australia.",
+    "url": "https://www.reddit.com/r/investing/comments/1y9i1ah/60k_in_commonwealth_bank_of_australia/",
+    "author": "ExcitingUpstairs259",
+    "score": 9,
+    "selftext": "I bout about 700+ shares in CBA in the late 90s and it’s grown from that initial investment (I think about £8k) to around £60k. I receive dividends of around £1700 a year. \n\nThis investment makes up about 30% of my portfolio. \n\nQuestion. Would it be wise to now hold this money here, or sell the shares and stick the money into something like a high interest savings account? \n\nI worry this is a lot of money tied up in one company.",
+    "subreddit": "investing",
+    "created_utc": 1796068566,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "The general rule is, if you had that 60k in your hands right now, would you invest it all in CBA?\n\nif not, then you should diversify. ",
+        "score": 4,
+        "author": "RickMuffy"
+      },
+      {
+        "body": "The Australian real estate market is heading towards a recessionary reckoning,\n\nI'd sell but ultimately the choice is yours ",
+        "score": 2,
+        "author": "SYD-LIS"
+      },
+      {
+        "body": "£ presumably is UK Pounds and implies a UK tax domicile.\n\nCapital Gains Tax may be a consideration unless the shares are in a tax-sheltered account like an ISA (which is what all PEPs in the 1990s were converted into).",
+        "score": 2,
+        "author": "librariancap"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1y9r5cr",
+    "title": "Thoughts on a modified Golden Butterfly with 60% equities?",
+    "url": "https://www.reddit.com/r/investing/comments/1y9r5cr/thoughts_on_a_modified_golden_butterfly_with_60/",
+    "author": "BikingThroughClouds",
+    "score": 8,
+    "selftext": "After doing some more research, I’m leaning towards a modified Golden Butterfly with 60% equities.\n\nButterfly 60:  \n•\t⁠\t•\t30% VTI  \n•\t⁠\t•\t30% AVUV  \n•\t⁠\t•\t14% VGLT  \n•\t⁠\t•\t14% VGSH  \n•\t⁠\t•\t12% GLDM  \nGlobal Butterfly 60:  \n•\t⁠\t•\t30% VTI  \n•\t⁠\t•\t15% AVUV  \n•\t⁠\t•\t15% VXUS  \n•\t⁠\t•\t14% VGLT  \n•\t⁠\t•\t14% VGSH  \n•\t⁠\t•\t12% GLDM\n\nI’ve done some historical backtesting and Monte Carlo simulations, and both seem to hold up reasonably well against 100% equities, especially during major downturns.I’m willing to give up some potential returns in exchange for smaller drawdowns and potentially shorter recovery times. I’m also not entirely comfortable with going 100% equities given current valuations and the possibility of an AI bubble.  \nCurious what you guys think of these builds. Would you change anything? I’m leaning towards the global version myself, but I’m open to being convinced otherwise.",
+    "subreddit": "investing",
+    "created_utc": 1796091607,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Here's one differing viewpoint. For me, this is light on international, long term treasuries have high volatility for a \"stabilizing\" part of a portfolio, and as a hard asset gold has no case for earnings growth. I personally hold 5% of the total in a couple of natural resources funds rather than gold. \n\nYou haven't told us your age or the rate of return you need to meet your goal. ",
+        "score": 4,
+        "author": "CapeMOGuy"
+      },
+      {
+        "body": "He is 30 years away from retirement. Every told him in prior posts that the All Weather and other risk parity portfolios are for wealth preservation, not for accumulation 30 years away from retirement. I don't think he got the message.",
+        "score": 3,
+        "author": "Fenderstratguy"
+      },
+      {
+        "body": "you took a five slice portfolio and made 30% of it AVUV. thats not a modified butterfly thats a small cap value tilt with some bonds next to it, and if thats what you want just run a 60/40 and stop pretending the gold sleeve is doing anything at 12%, the original is 20% because 20% is enough to actually show up in the bad inflation years, 12% is just you paying an expense ratio to feel diversified. and the backtest bit, you tested a 60% equity portfolio against 100% equities and were happy it fell less. yeah. it has fewer stocks in it. what did you think was going to happen. honestly the monte carlo part gets me more, everybody runs one and everybody comes back with the same beautiful number because the assumptions are all yours to pick. wait what is VGS supposed to be though, is that meant to be VGSH or the vanguard international share thing, because those are two very different portfolios and 14% of the second one next to 14% VGLT is not what you typed in build one",
+        "score": 3,
+        "author": "Loose_Ideal_4625"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   },
   {
     "id": "1y93ghw",
@@ -357,28 +363,12 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1y96gn9",
-    "title": "Daily General Discussion and Advice Thread - November 30, 2026",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1y96gn9/daily_general_discussion_and_advice_thread/",
-    "author": "AutoModerator",
-    "score": 2,
-    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\n​\n\nIf your question is \"I have $10,000, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer. .\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
-    "subreddit": "StockMarket",
-    "created_utc": 1796040182,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "This is a bit of newbie question.\n\nWouldn't having 23h trading in the US actually drive volatility and make the markets with other region (assuming they stick to their usual schedules) behave in a sort of unbalanced way?\n\nI always thought that markets opening and closing based on different time zones was problematic but this seems it would only make things worse.\n\nWhat would the impact be on financial institutions such a bank, funds etc",
-        "score": 1,
-        "author": "MisterHole123"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-11-30",
+    "savedAt": {
+      "_seconds": 1796064742,
+      "_nanoseconds": 372000000
+    }
   },
   {
     "id": "1y93u4b",
@@ -393,6 +383,31 @@ window.dailyTrends = [
     "top_comments": [],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה.",
+    "dateString": "2026-11-30",
+    "savedAt": {
+      "_seconds": 1796064743,
+      "_nanoseconds": 373000000
+    }
+  },
+  {
+    "id": "1y90j24",
+    "title": "Moronic Monday - November 30, 2026 - Your Weekly Questions Thread",
+    "url": "https://www.reddit.com/r/finance/comments/1y90j24/moronic_monday_november_30_2026_your_weekly/",
+    "author": "AutoModerator",
+    "score": 2,
+    "selftext": "This is your safe place for questions on financial careers, homework problems and finance in general. No question in the finance domain is unwelcome.\n\nReplies are expected to be constructive and civil.\n\nAny questions about your *personal* finances belong in r/PersonalFinance, and career-seekers are encouraged to also visit r/FinancialCareers.",
+    "subreddit": "finance",
+    "created_utc": 1796018473,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה.",
+    "dateString": "2026-11-30",
+    "savedAt": {
+      "_seconds": 1796064741,
+      "_nanoseconds": 867000000
+    }
   }
 ];
