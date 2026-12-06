@@ -1,113 +1,5 @@
 window.dailyTrends = [
   {
-    "id": "1yd0ket",
-    "title": "Scam Altman strikes again!",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1yd0ket/scam_altman_strikes_again/",
-    "author": "jhovudu1",
-    "score": 1335,
-    "selftext": "[https://x.com/Kalshi/status/2128952984466010380](https://x.com/Kalshi/status/2128952984466010380)\n\nAre the wheels falling off the bus?  Because I think this is what happens when the wheels start to fall off the bus.  And people called Nvidia's circular financing shady....",
-    "subreddit": "StockMarket",
-    "created_utc": 1796421323,
-    "thumbnail": "https://preview.redd.it/db8wai526m5i1.png?width=140&height=39&auto=webp&s=a199263d28060c75fe4ef18543b959e3c25d4952",
-    "top_comments": [
-      {
-        "body": "With whose money? In a scenario where OpenAI gets devalued this drastically, the spillover effects on the entire industry will also crush SpaceX.",
-        "score": 43,
-        "author": "Greedyanda"
-      },
-      {
-        "body": "OpenAI committed 750 billion in spending in the next four years. If they can't make that spending happen, it will have a dramatic effects on all the others. ",
-        "score": 23,
-        "author": "jo0stjo0st"
-      },
-      {
-        "body": "If Trump can exist as the elected president of the United States, a second time, anything is possible. ",
-        "score": 22,
-        "author": "No_Mercy_4_Potatoes"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ycnlya",
-    "title": "Nvidia Fell 4.45% Premarket After Warren Warned Huang Could Face Prosecution and Floated a Breakup",
-    "url": "https://www.reddit.com/r/investing/comments/1ycnlya/nvidia_fell_445_premarket_after_warren_warned/",
-    "author": "Formal-Grass-3173",
-    "score": 488,
-    "selftext": "Warren took Huang back to one customer, Megaspeed. She pointed to his earlier public assurances about chip diversion and asked him to tell senators how many chips Nvidia had sold to Megaspeed and which ones had ended up in China. Huang defended his earlier statements and said he still believed Megaspeed had not diverted chips to China.\n\n**Warren said Huang should be “prosecuted to the full extent of the law” if evidence showed he had committed a crime.** She put his testimony that day within the scope of that warning. She also pressed him on what Nvidia had told the Commerce Department in applications for export licenses. Huang said the company had argued that China’s military was unlikely to rely on U.S. technology, just as the U.S. military would be unlikely to rely on Chinese technology.   source: [https://ournews.live/news/nvidia-fell-premarket-warren-prosecution-breakup?lang=en](https://ournews.live/news/nvidia-fell-premarket-warren-prosecution-breakup?lang=en)",
-    "subreddit": "investing",
-    "created_utc": 1796389378,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "It's even worse than that. China's government is doing a massive push to make their own chips while the US pulled the rug under Nvidia and is sabotaging it's own industry at every opportunity.   \n  \nIf the measures Nvidia was taking to comply with exports controls were so dissatisfactory why wait this long to do anything about it? If the Chinese spy was so obvious why did no one warn Nvidia about it?",
-        "score": 2,
-        "author": "FalseDiamond7930"
-      },
-      {
-        "body": "Trump controls the department that would start a trial, and it's clear that he's throwing his weight around to prevent that from happening. The only option for any accountability is either California prosecuting them for state level crimes (which, frankly, is a moonshot), and congressional hearings getting things on the record for either perjury or prosecution when there's a new president heading the DOJ.\n\nIf you *actually* want accountability, you wouldn't be saying that congress is \"grandstanding\", because that's one of the only levers we have.",
-        "score": 2,
-        "author": "Falcon4242"
-      },
-      {
-        "body": "Good for you. I hope they break up the Republican and Democratic parties and bar them from serving",
-        "score": 2,
-        "author": "KieferSutherland"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yc2nws",
-    "title": "CBS: Commerce Sec. Lutnick & deputies impeded \"50-60\" BIS investigations into potential export control evasion involving Nvidia chips. Plus some nuggets from Huang's testimony + potential subpeonas for Lutnick & the Nvidia board",
-    "url": "https://www.reddit.com/r/investing/comments/1yc2nws/cbs_commerce_sec_lutnick_deputies_impeded_5060/",
-    "author": "captain_ahabb",
-    "score": 439,
-    "selftext": "[CBS: Lutnick, deputies impeded probes into Nvidia chip smuggling, insiders say: \"Cases died inside Commerce\"](https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/)\n\n>Investigations involving export control violations are typically the domain of Commerce Department investigators. But dozens of those probes involving alleged transfers of Nvidia chips to China ground virtually to a halt last year, according to four individuals familiar with the department's enforcement arm.\n\n>Both Lutnick and his deputy, Undersecretary Jeffrey Kessler, who is in charge of BIS, regularly stymied officers' examination of foreign entities that investigators suspected of selling chips to China, the sources claimed.\n\n>\"There were 50 or 60 investigations\" involving Nvidia chips and third-party companies, said a source familiar with the department, who did not want to be identified for fear of retaliation, adding that the cases were \"macheted down\" following repeated meetings with Nvidia executives, including chief counsel Tim Teter and CEO Jensen Huang. **One source told CBS News that Teter and Kessler spoke multiple times a day.**\n\n>Enforcement officials said they were discouraged from pursuing significant Nvidia customers, **including Megaspeed,** the Singapore company formerly run by alleged Chinese intelligence asset Alice Huang, who was involved in a romantic relationship with Jensen Huang. (China has denied the spying allegations.) Megaspeed bought up to $13 billion worth of Nvidia servers, records show.\n\nSome other notes from Huang's trainwreck hearing today:\n\n>Huang said that in his conversations with Donald Trump, the president did not mention the intelligence community’s concerns about Alice Huang.\n\n>Huang said he did not know if Nvidia alerted the commerce department about their [June 2025] decision to block chip sales to Megaspeed, considering it took over a year [later] for the Bureau of Industry and Security to add the company to a trade blacklist.\n\n>Huang says that he 'did not' know Trump and Lutnick have Nvidia investments\n\n>Republican senator Pete Ricketts, of Nebraska, called on chair Tim Scott [R] and ranking member Elizabeth Warren [D] to **subpoena members of the Nvidia board** “to find out what they were aware of”.\n\n>As the hearing concluded today, all the banking committee senators voted **to subpoena commerce secretary Howard Lutnick** if he fails to appear before lawmakers, as scheduled on 17 December.\n\n[Bonus from CNBC: Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S. ](https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html)\n\nNvidia's $25m donation to the ballroom and Nvidia's 15% kickback to the US government sure look significant now. We somehow managed to do Teapot Dome and Iran-Contra at the same time. \n\nEveryone involved with this story is so insanely fucked. It's incomprehensible that anyone thought it was a good idea to bring Huang back.",
-    "subreddit": "investing",
-    "created_utc": 1796325282,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "That testimony today was wiiiiiild. Jensen Huang is not great at being questioned and he self admitted to breaking the law when he acknowledged his security clearance and did not report his continual contact with a foreign national. \n\nSure, he said he asked his lawyers who supposedly told him he did not need to report it and adhere to his legal obligations (don't believe), but he said that was very recent (not sure I believe). This was very recent, but he didn't have to disclose this when he actually got his security clearance? I mean, wtf.\n\nHe did not know people in the administration had a big ownership in his stocks? He did not know there was serious concerns about Alice Huang until very recently, but [reporting about this very issue was done in the NYT back in Oct, 2025?](https://www.nytimes.com/2025/10/09/technology/nvidia-chips-china-megaspeed.html?unlocked_article_code=1.sE8.6NM0.oXfOAHjYSjmt&smid=url-share)\n\nThis dude is so full of shit and has broken the law and lied today under oath.",
-        "score": 82,
-        "author": "cheddarben"
-      },
-      {
-        "body": "Trump is a lame duck and right wing media has their own agenda that has to outlast him. I think they're gonna come down on the side of the sincere China hawks here.",
-        "score": 47,
-        "author": "captain_ahabb"
-      },
-      {
-        "body": "Trump and his cronies talk so much about ensuring that China does not get advanced AI chips. Behind the scenes, they were turning a blind eye if the report is accurate. Nothing came out of 50-60 investigations? While investigations were ongoing, we continued to sell billions in chips.\n\nNVdia played along as it helped with their revenue. \n\nMy country needs people that do what they say. My country needs people that put country first",
-        "score": 45,
-        "author": "lushootseed"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yd0rx3",
-    "title": "Nvidia says quarterly earnings filing will be delayed",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1yd0rx3/nvidia_says_quarterly_earnings_filing_will_be/",
-    "author": "TorukMaktoM",
-    "score": 333,
-    "selftext": "Nvidia said it was not able to file its quarterly earnings statement on time with the U.S. Securities and Exchange Commission.\n\nShares of Nvidia plunged 25% in November, their worst month since 2022, as the scandal surrounding Jensen Huang was made public.\n\nEven with Huang back as CEO, the company faces intense pressure in Washington, D.C.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796421845,
-    "thumbnail": "https://external-preview.redd.it/98Mk7RwS7uestHE86JrDV2pK21GqEifhAt4BYfZcaUc.jpeg?width=140&height=78&auto=webp&s=ab8ce681d191547e6fa3f4b86410d0107a852c21",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
     "id": "1ycupaq",
     "title": "Jon Stewart questions why humanity rests on Jensen",
     "url": "https://www.reddit.com/r/finance/comments/1ycupaq/jon_stewart_questions_why_humanity_rests_on_jensen/",
@@ -136,196 +28,12 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ych03i",
-    "title": "Nasdaq futures drop 2.5% as traders await big November jobs report: Live updates",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ych03i/nasdaq_futures_drop_25_as_traders_await_big/",
-    "author": "TACO_Orange_3098",
-    "score": 171,
-    "selftext": "  \nYIKES !! Thank you OPEN AI :/\n\n  \nU.S. stock futures fell early Friday as traders looked forward to the release of November’s payrolls report.\n\n[Nasdaq-100 futures](https://www.cnbc.com/quotes/@ND.1/) dropped 2.5% as [The Wall Street Journal](https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56) reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter, citing people familiar with the matter.\n\n[S&P 500 futures](https://www.cnbc.com/quotes/@SP.1/) were down 1.16%. Futures tied to the [Dow Jones Industrial Average](https://www.cnbc.com/quotes/@DJ.1/) lost 260 points, or 0.51%.\n\nIn Asia, South Korea’s [Kospi](https://www.cnbc.com/quotes/.KS11/) reversed course to drop 4.6%, while Japan’s [Nikkei 225](https://www.cnbc.com/quotes/.N225/) fell 2.6%. Hong Kong’s [Hang Seng Index](https://www.cnbc.com/quotes/.HSI/) fell 1% and mainland’s CSI 300 declined 1.5%. Australia’s [S&P/ASX 200](https://www.cnbc.com/quotes/.AXJO/) advanced 0.4%.\n\nIn regular U.S. trading, the S&P 500 eked out a narrow gain of 0.06%. The [Nasdaq Composite](https://www.cnbc.com/quotes/.IXIC/) climbed despite [Nvidia](https://www.cnbc.com/quotes/NVDA/) shares slipping as CEO Jensen Huang appeared before the Senate Banking Committee Thursday. The [Dow](https://www.cnbc.com/quotes/.DJI/) was the underperformer of the major averages, losing about 100 points, or 0.2%.\n\nWeek to date, the major averages are poised for gains. Through Thursday’s close, the S&P 500 is up 1.5%, while the Dow is heading for a 0.8% advance. The Nasdaq is on track to gain 2.7%.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796365084,
-    "thumbnail": "https://external-preview.redd.it/md46Oxkj5YrCujor1pUtTgblgbWhii221cgXeKPbCfo.jpeg?width=140&height=78&auto=webp&s=ff6d9bffd56f50e0aa998d0035fe70b06ae6f404",
-    "top_comments": [
-      {
-        "body": "Someday everyone will look back and wonder how they didn't see it all coming a mile away looking exactly like every major innovative bubble that ever existed. AI is here to stay, it will shape the future. The railroad was here to stay, it shaped the future. Same with the internet. \n\nThey are all major advancements that everyone knew were changing the world. Still makes bubbles. Both can be true",
-        "score": 38,
-        "author": "The_Pooh_Bear"
-      },
-      {
-        "body": "Bubble pops first, shake out the losers, then pick the winners. And there will be winners, since AI is here to stay (whether I like it or not) and the heavy investment into AI data centers should be recouped (even when the explosive growth rates slow or even stop after a big crash)",
-        "score": 27,
-        "author": "m_sobol"
-      },
-      {
-        "body": "Bet for America and you lost money this year",
-        "score": 25,
-        "author": "dakameltua"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ycp8pl",
-    "title": "November Jobs report MINUS 6000",
-    "url": "https://www.reddit.com/r/investing/comments/1ycp8pl/november_jobs_report_minus_6000/",
-    "author": "DistributionBroad173",
-    "score": 122,
-    "selftext": "The November jobs will be revised over the next two months, so, this is not the final number.\n\nOctober revised from +163,000 to +144,000\n\nSeptember revised from +60,000 to +3000\n\nThis means, the job market is contracting.\n\nCorporations announced 75,321 job cuts in November.  Far below what layoffs were last year.\n\nWhich also means, less chance of a rate hike.\n\n",
-    "subreddit": "investing",
-    "created_utc": 1796393823,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Because there is an orange child to appease with fluffed numbers.",
-        "score": 87,
-        "author": "Nasty_Goblin"
-      },
-      {
-        "body": "How the heck to they get the predictions so wrong?",
-        "score": 62,
-        "author": "bejammin075"
-      },
-      {
-        "body": "it’s been wrong since covid. Seems like a lot of things have changed and the way data has been gathered has not kept up",
-        "score": 35,
-        "author": "SameCategory546"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ycnoyn",
-    "title": "A $5.9B bank failed, and none of the regulators mentioned it in their hearing statements",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ycnoyn/a_59b_bank_failed_and_none_of_the_regulators/",
-    "author": "FaultLinesNews",
-    "score": 112,
-    "selftext": "United Fidelity Bank of Evansville, Indiana was closed by the OCC on Friday, November 27, with the FDIC as receiver. The bank held about $5.9 billion in assets, and the FDIC estimates the failure will cost the Deposit Insurance Fund $1.83 billion, the largest bank failure since April 2024.\n\n  \nFour days later, the House Financial Services Committee held its oversight hearing for the prudential regulators. The written statements from the Fed's vice chair for supervision, the Comptroller, and the FDIC chairman do not mention the bank, its closure, or the receivership. The failure came up only because members raised it.\n\n  \nThe September call report was public, and it was not quiet. Multifamily loans on nonaccrual status were $2.14 billion, against $121 thousand a year earlier. Total nonaccrual loans were $2.16 billion, against an allowance for credit losses of $6.3 million. The Comptroller said the call report had not shown the bank to be critically undercapitalized, and that what forced the closure was its inability to meet daily obligations.\n\n  \nCurious how others read that gap. Is a call report showing $2.16 billion nonaccrual against a $6.3 million allowance a supervision miss, a disclosure lag, or just how fast these failures move at the end?",
-    "subreddit": "StockMarket",
-    "created_utc": 1796389626,
-    "thumbnail": "self",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
-    "id": "1ycci3n",
-    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ycci3n/anthropic_to_join_nasdaq100_index_under_fastentry/",
-    "author": "TorukMaktoM",
-    "score": 112,
-    "selftext": "Anthropic will join the Nasdaq-100 as part of the benchmark’s annual December reconstitution, Nasdaq said.\n\nShares of the AI company closed 8% higher ahead of the announcement, above their opening price of $111.50 from Anthropic’s Nasdaq debut last month.\n\nSpaceX similarly joined the Nasdaq-100 soon after its blockbuster IPO in June.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796350973,
-    "thumbnail": "https://external-preview.redd.it/v7EAM-epJO4Al8bbiKNr1czLvFQ4BgC0D8g6D8YJ_VA.png?width=140&height=78&auto=webp&s=39b39dbc6fcf417146ebf093570124dbbfdeff1d",
-    "top_comments": [
-      {
-        "body": "The greatest scam in US history",
-        "score": 50,
-        "author": "lostinelydan"
-      },
-      {
-        "body": "The next bubble pop will be catastrophic ",
-        "score": 14,
-        "author": "mudbuttcoffee"
-      },
-      {
-        "body": "Well, then, this explains the recent run-up to 121, implying that it will be a 'buy the rumour, sell the new' event, as with SpaceX \n\nCould be a nice swing trade here\n\nEdit: hmm... 15-des lockup right before at like 300M shares worth 35B at current prices vs roughly 10B index rebalance buys upon inclusion. I feel like plankton to the whales",
-        "score": 5,
-        "author": "Costanza_Travelling"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yc7qbo",
-    "title": "What is the most damning evidence against Jensen Huang / Nvidia?",
-    "url": "https://www.reddit.com/r/business/comments/1yc7qbo/what_is_the_most_damning_evidence_against_jensen/",
-    "author": "xitizen7",
-    "score": 47,
-    "selftext": "This post captures a timeline of the Nvidia relationship with Megaspeed. \n\n  \nWhat is the most damming evidence against Huang/Nvidia?",
-    "subreddit": "business",
-    "created_utc": 1796337765,
-    "thumbnail": "https://external-preview.redd.it/TcTdnhkh_E_15sHTgWh3u5HQ22lR_v1icw-x7RtKQxI.jpeg?width=140&height=93&auto=webp&s=86da3f1d55f956c4fd19af1bec52c1a866ce09db",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה.",
-    "dateString": "2026-12-04",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-05",
     "savedAt": {
-      "_seconds": 1796394913,
-      "_nanoseconds": 364000000
+      "_seconds": 1796484405,
+      "_nanoseconds": 302000000
     }
-  },
-  {
-    "id": "1yc5k7l",
-    "title": "U.S. Equities Refuse to Enter a Bear Market: How Long Can the Party Last?",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1yc5k7l/us_equities_refuse_to_enter_a_bear_market_how/",
-    "author": "Designer_Donkey_7743",
-    "score": 31,
-    "selftext": "Since late November, U.S. equities have staged a sharp rebound after an unsettling pullback, sending a clear message through price action that the market refuses to roll over. That resilience is not built out of thin air. It rests on a combination of corporate fundamentals, ample liquidity, and political will.\n\nOn the surface, earnings and forward guidance remain constructive, and strong cash flows from market leaders continue to keep short sellers on the defensive. Systemic liquidity also remains sufficient, with no tightening shock severe enough to trigger forced selling. Beyond market mechanics, political intervention plays an unmistakable role. For Trump, the stock market is both a real-time scorecard of his presidency and tied to his personal net worth. A sustained downturn is simply unacceptable to the White House, and recent moves surrounding key names like Nvidia highlight how closely executive signaling and market sentiment have become intertwined.\n\nThe real question is how far policy support and existing liquidity can carry this rally. Much of the current flow is just capital rotating between bonds and equities or shifting across sectors, rather than fresh money entering the system. Meanwhile, executive intervention acts like a short-term stimulant: it can lift sentiment and delay a sell-off, but pricing power eventually returns to fundamentals and return on capital.\n\nBeneath the index level, valuation distortions are growing harder to ignore. Several Dow components now trade at multiples well above the broader tech sector, while tech stocks that look cheaper on paper may still harbor unrecognized value traps.\n\nBefore his passing, Warren Buffett called the market a \"giant casino.\" Michael Burry has backed his skepticism with short positions, and veterans like Ray Dalio and Howard Marks continue to warn about late-cycle risks. As seasoned investors fasten their seatbelts, everyone else faces a simple choice, to borrow a line from Chinese economist Fu Peng: \"you think you're basking in the light, but in the end you may just stand bare in the light.\"\n\nHistory offers no precedent for a market that never crashes, or asset prices held up indefinitely by willpower and policy. Refusing to enter a bear market reflects near-term momentum, not immunity from the cycle. Nobody can time the exact second the music stops, but every investor still decides whether to dance right off the cliff.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796332278,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "You brokies were saying it was all over just a month ago. Always inverse reddit ",
-        "score": 30,
-        "author": "press_Y"
-      },
-      {
-        "body": "When Dems officially are an acceptable scapegoat ",
-        "score": 26,
-        "author": "SokkaStyle92"
-      },
-      {
-        "body": "50bps locked in.  CDs are offering 4.8%\n\nCmon",
-        "score": 8,
-        "author": "Srnkanator"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ycv7ws",
-    "title": "Qatar's sovereign fund now co-owns AES, one of the biggest US power companies, after a $35B take-private closed Dec 2",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ycv7ws/qatars_sovereign_fund_now_coowns_aes_one_of_the/",
-    "author": "SearchSideofPE",
-    "score": 28,
-    "selftext": "a consortium led by BlackRock's Global Infrastructure Partners and EQT, with CalPERS and the Qatar Investment Authority, closed its take-private of AES. shareholders got $15.00/share, about $10.7B of equity value and $35.1B of enterprise value, all paid in equity, and AES no longer trades on the NYSE. AES runs 35+ GW of capacity plus the regulated AES Indiana and AES Ohio utilities, and calls itself one of the largest clean-energy suppliers to tech. so a gulf sovereign fund is now on the cap table of a US utility that powers AI data centers. curious how people think this plays with regulators going forward. source: [AES's completion announcement](https://www.aes.com/energy-insights/aes-announces-completion-acquisition-consortium-led-global-infrastructure-partners)",
-    "subreddit": "StockMarket",
-    "created_utc": 1796408145,
-    "thumbnail": "self",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
-    "id": "1yc92tj",
-    "title": "I really truly want to like IBKR so badly",
-    "url": "https://www.reddit.com/r/investing/comments/1yc92tj/i_really_truly_want_to_like_ibkr_so_badly/",
-    "author": "Fun-Feedback3926",
-    "score": 24,
-    "selftext": "It has all the makings of being like, almost the perfect brokerage. But dawg whyyyyy does it take 3-5 business days to do literally fkn anything at all\n\nEvery other major brokerage (never used Vanguard but I’ll just assume) has for the most part, solved this issue. Yeah there might be a little lag on funds settling sometimes with them & stuff but between how ridiculously clunky the UI is and the fact you can’t switch tabs on IBKR without it needing 72+ hours to process & think about it (hyperbole but only just), and that’s not even touching the wait times surrounding anything that actually involves moving coin around it’s just 🫠\n\nBetween the resources they have & the software design abilities of both humans AND ***especially*** AI (not that I advocate for that usage of it), it’s just so disappointing that a platform that’s so comprehensive and really allows for damn near anyone to, in theory at least, utilize it, makes the whole experience so tedious & inefficient it ends up driving people away from it.\n\nI know there’s a learning curve to using IBKR, that’s fair enough, but ffs guys put some of that money to work and make your interface reflect the quality of your product \n\nRant over, been brokerage shopping ever since Fidelity and I had a not so pretty breakup ",
-    "subreddit": "investing",
-    "created_utc": 1796341342,
-    "thumbnail": "self",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
   },
   {
     "id": "1ycwzhe",
@@ -356,37 +64,267 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-05",
+    "savedAt": {
+      "_seconds": 1796484409,
+      "_nanoseconds": 282000000
+    }
   },
   {
-    "id": "1ycbmvl",
-    "title": "Salesforce's Q3 Non-GAAP EPS jumped 27%, yet free cash flow fell 33%, net debt jumped 6.6x to $32B in nine months, interest expense rose 7x, and strategic investment gains carried 37% of 9M pretax profit",
-    "url": "https://www.reddit.com/r/investing/comments/1ycbmvl/salesforces_q3_nongaap_eps_jumped_27_yet_free/",
-    "author": "filingdelta",
-    "score": 21,
-    "selftext": "I went through Salesforce's Q3 FY27 8-K and 10-Q (quarter ended October 31, 2026) and the contrast between the headline earnings beat and what happened to the balance sheet and cash flow is hard to miss.\n\nOn the surface, management called it a record third quarter: revenue grew 13% YoY to $11.6B (including $470M from Informatica), GAAP operating margin hit 22.8% (Non-GAAP 36.4%), Non-GAAP EPS jumped 27% to $4.14, and they finished their $25B accelerated share repurchase, retiring 133M shares (-14% of shares outstanding).\n\nHere is what jumped out once I opened the 10-Q statements:\n\nFirst, the $25B buyback and M&A completely reshaped the balance sheet. Between January 31 and October 31, total debt surged 172% from $14.439B ($4.000B current + $10.439B noncurrent) to $39.295B (all noncurrent). At the same time, cash and marketable securities dropped from $9.565B to $7.326B ($6.624B cash + $702M marketable securities). That pushed net debt up roughly 6.6x in nine months, from $4.874B to $31.969B.\n\nYou can already see that debt hitting the income statement. Q3 interest expense jumped nearly 7x YoY to $467M (from $67M a year ago), and nine-month interest expense rose more than 6x to $1,257M (from $202M). At Q3's run rate, Salesforce is paying close to $1.9B a year in interest.\n\nSecond, strategic investment gains quietly carried the pretax line. In Q3, Gains on strategic investments, net came in at +$482M (vs. +$263M a year ago), which almost dollar-for-dollar offset the $467M interest bill. Over the full nine months, strategic investment gains hit $3,653M (vs. $206M last year) - 36.6% of Salesforce's entire $9,990M nine-month pretax profit. Strip those investment gains out of both periods and 9M pretax profit actually slipped \\~5% YoY ($6,337M vs. $6,686M), because the +$1.055B jump in interest expense more than ate up the +$873M increase in GAAP operating income ($7,335M vs. $6,462M). Meanwhile, goodwill is now $62.695B, or 56.6% of total assets ($110.706B).\n\nThird, cash flow and Q4 guidance cooled off sharply. Q3 operating cash flow fell 29% YoY to $1.6B and free cash flow dropped 33% YoY to $1.5B. For full-year FY27, management kept CFO and FCF growth guidance at just 4%-5% YoY, even with full-year revenue guided up 11%-12% ($46.25B-$46.40B, which includes slightly over 3 points from Informatica). For Q4, revenue growth slows to 8%-10% ($12.14B-$12.29B), cRPO growth slows from 14% to \\~9% (\\~10% CC), GAAP EPS drops \\~42% sequentially from $2.47 to $1.42-$1.44, and Non-GAAP EPS drops \\~18% from $4.14 to $3.39-$3.41.\n\nTo be fair, the underlying software business still put up solid operating numbers. Q3 GAAP operating income grew 21.4% YoY to $2,657M, full-year GAAP operating margin is guided to 20.0% (with SBC at 9.0% of revenue), cRPO reached $33.6B (+14% YoY / +15% CC), total RPO hit $65.3B (+10%), and there is $0 in current debt maturing inside 12 months. Shrinking the share count by 14% is also meaningful if organic growth holds up.\n\nWhat I am watching from here is whether FY28 FCF can actually break out above 4%-5% growth with a \\~$1.9B annual interest bill now baked in, and what organic growth looks like once Informatica laps and cRPO settles near 9%-10%.\n\nFor CRM holders: do you view borrowing \\~$25B to retire 14% of the float as smart capital allocation at these multiples, or does a $32B net debt load with 4%-5% FCF growth change the risk profile for you?\n\n\n\n(Not investment advice - just sharing notes from reading the Q3 10-Q and 8-K.)\n\n",
+    "id": "1ydkf8g",
+    "title": "Tell me your thoughts please",
+    "url": "https://www.reddit.com/r/investing/comments/1ydkf8g/tell_me_your_thoughts_please/",
+    "author": "907-BusDriver",
+    "score": 18,
+    "selftext": "Hey guys, \n\nJust have some quick questions for you guys, want to know your thoughts. I’m 38 years old, married with two kids. Only started investing about 4 years ago (sad to say). Have $45k in index funds but I have two properties with total equity around $320k total.  Professionally, I’ve managed group homes for most of my career- for individuals with disabilities to the elderly and youth.  I recently got a job offer to run a group home for youth for a local organization. The pay is $100k per year- has a 401k with 6% matching. But the real benefit is they provide housing that is rent free, utilities free and they reimburse us on food/groceries we purchase every two weeks. I did the math with Muse AI, and I should be able to retire around 56 if I choose to do so, but I’m thinking I should probably go until I’m 65-77 years old. I’m wondering if the concentration of my work tied to housing and food is a good idea or too much risk?  Thanks! ",
     "subreddit": "investing",
-    "created_utc": 1796348419,
+    "created_utc": 1796484461,
     "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1ycu4ci",
+    "title": "Fed Expected To Raise Rates In December And Early 2027, Says OECD – Sees US Inflation Returning To Target In 2028",
+    "url": "https://www.reddit.com/r/finance/comments/1ycu4ci/fed_expected_to_raise_rates_in_december_and_early/",
+    "author": "Raw_Rain",
+    "score": 8,
+    "selftext": "The real question is whether the economy can absorb another rate increase without compromising business growth and access to capital.",
+    "subreddit": "finance",
+    "created_utc": 1796405539,
+    "thumbnail": "https://external-preview.redd.it/919C-gt3e91tAi261z6SljyKqHcVv8fApNdqC3C_Gik.jpeg?width=140&height=93&auto=webp&s=f1366d385fb6537d4b7e5f75e33540f441f29f2b",
     "top_comments": [
       {
-        "body": "Debt funded buy backs boost EPS but hurt cash flow. Relying on investment gains to cover interest is risky. With FCF stalling, this definitely changes the risk profile for the worse. ",
-        "score": 8,
-        "author": "Ornery-Break-7369"
-      },
-      {
-        "body": "That asymmetry is the core shift: the \\~$1.9B annualized interest bill ($467M in Q3) is fixed and recurring, whereas strategic investment gains ($482M in Q3, $3.65B across 9M on a $12.2B portfolio) are lumpy mark-to-market items.\n\nQ3 GAAP operating income ($2.66B) still covers interest comfortably at \\~5.7x, so it is not a solvency issue, but it does turn Salesforce from a net-cash compounder into a leveraged balance sheet where stalling at 4%-5% FCF growth leaves much less margin for error if portfolio marks cool off.",
-        "score": 4,
-        "author": "filingdelta"
-      },
-      {
-        "body": "borrowed $25B to shrink the share count, then covered the interest bill with investment gains. 37% of pretax profit from the portfolio, hell of a software company.",
+        "body": "Rates go up again and inflation is predicted to be under control \"later.\"\n\nLather, rinse, repeat.",
         "score": 3,
-        "author": "Neither_Worth3542"
+        "author": "skoltroll"
+      },
+      {
+        "body": "No way, not with the job numbers",
+        "score": 1,
+        "author": "EnragedMoose"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1yd376p",
+    "title": "Ulta Beauty's Q3 EPS rose 14.8% and FY26 guidance moved higher, yet 9-month buybacks ran 4.3x free cash flow and short-term debt reached $700.4M against $238.8M in cash",
+    "url": "https://www.reddit.com/r/investing/comments/1yd376p/ulta_beautys_q3_eps_rose_148_and_fy26_guidance/",
+    "author": "filingdelta",
+    "score": 7,
+    "selftext": "I read through Ulta Beauty's Q3 FY26 8-K and 10-Q (13 weeks ended October 31, 2026) and the store-level execution looks genuinely strong - while the balance sheet tells a much more aggressive buyback story than the headline suggests.\n\nOn the surface, it was a clean beat-and-raise: net sales grew 7.8% YoY to $3.08B, comps rose 5.8% driven mainly by a 4.0% jump in transactions, operating income rose 11.7% to $345.6M (11.2% margin, +40 bps), diluted EPS rose 14.8% to $5.90, and full-year FY26 EPS guidance moved up from $28.70-$29.00 to $29.05-$29.25 (sales growth raised to 7.9%-8.0%, comps to 4.4%-4.5%).\n\nHere is what stood out once I looked at cash flow and the balance sheet:\n\nFirst, a big chunk of that 14.8% EPS growth came from shrinking the share count well ahead of free cash flow. Q3 GAAP net income grew 9.0% YoY to $251.7M (which included a $3.3M equity loss from the Mexico JV and a slightly higher 25.3% tax rate vs. 24.1% last year). The nearly 6-point gap to 14.8% EPS growth came from diluted shares dropping 5.1% YoY to 42.6M.\n\nAcross the first nine months of FY26 (39 weeks ended Oct 31), operating cash flow was $510.1M (up from $322.2M a year ago) and CapEx was $234.1M, leaving roughly $276.0M in 9M free cash flow. Over that same period, Ulta spent $1.2B repurchasing 2.1M shares (excluding excise taxes) - more than 4.3x its nine-month free cash flow.\n\nSecond, that buyback pace pushed Ulta into a net short-term debt position right before the holidays. Cash and cash equivalents ended Q3 at just $238.8M, while short-term debt stood at $700.4M - a \\~$461.6M net short-term debt position. Management's own release says the short-term debt is primarily to support working capital needs and ongoing capital allocation priorities, including share repurchases. Per the Q3 10-Q, $649.0M of that is drawn on Ulta's $1.0B revolving credit facility (secured by substantially all company assets), with the remaining $51.4M on Space NK's credit facility.\n\nAnd they are not done yet for FY26: $644.3M remained under the $3.0B buyback authorization at October 31, and management expects to complete it by the end of fiscal 2026 - alongside $166M-$216M of implied Q4 CapEx (full-year CapEx guidance stayed at $400M-$450M).\n\nTo be fair, retail cash flow is heavily Q4-weighted and the core business looks healthy. Comps of +5.8% were driven by +4.0% traffic rather than just price increases, gross margin edged up 10 bps to 40.5%, SG&A dropped 30 bps to 29.1%, and inventory rose only 2.7% YoY to $2.8B (well below 7.8% sales growth). Operating cash flow was also up 58% YoY through nine months, and the holiday fourth quarter is Ulta's biggest cash-harvest period, which should let them pay down a large piece of that revolver.\n\nWhat I am watching in the FY26 10-K is simple: whether Q4 holiday cash flow actually clears the $649M revolver draw while still finishing the remaining $644M buyback, or if Ulta carries short-term debt into FY27 to keep the repurchase engine running.\n\nFor ULTA holders: are you comfortable with management drawing $649M on the revolver to front-load buybacks ahead of Q4 holiday cash flow, or would you rather see buybacks paced strictly inside annual FCF?\n\n\n\n(Not investment advice - just sharing notes from reading the Q3 10-Q and 8-K.)\n\n",
+    "subreddit": "investing",
+    "created_utc": 1796428434,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1yddd4e",
+    "title": "Daily General Discussion and Advice Thread - December 05, 2026",
+    "url": "https://www.reddit.com/r/investing/comments/1yddd4e/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 6,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20 years?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know it's 100% safe?)\n* What are your current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "investing",
+    "created_utc": 1796461247,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "If you're newer to this and feeling overwhelmed by where to start, just pick a broad index fund and automate contributions. Seriously, that single decision removes most of the noise.\n\ntbh the hardest part isn't picking the right stock, it's staying consistent when markets drop 15% and everything feels urgent. People who kept buying through 2022 came out fine. Patience is doing more work than strategy for most people here.",
+        "score": 1,
+        "author": "Future-Apartment-689"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ydyy0s",
+    "title": "The low held through a hot PCE print, this week truely determines whether it was the bottom.",
+    "url": "https://www.reddit.com/r/investing/comments/1ydyy0s/the_low_held_through_a_hot_pce_print_this_week/",
+    "author": "OilAny787",
+    "score": 3,
+    "selftext": "On 22 November I argued the AI led sell off would most likely bottom that week, with October PCE as the trigger. Two weeks on, here's how that held up and what tests it next.\n\nThe low came on 20 November, with QQQ trading down to 606.22 intraday. October PCE landed on 25 November and was hot, with core at 3.3% against 3.2% expected. QQQ opened at 617, traded down to 607.74 and retested the low almost to the dollar, then closed at 633.93. The lowest trade since then is 636.72. Friday was a bad session with the WSJ reporting more fud, OpenAI's run rate stalled at about $50B, nearly 20% under its internal Q4 target, landed alongside a −6k November payrolls print. QQQ still closed at 654.41, about 8% above the low. Holding a retest on bad news is the behaviour I'd expect from a bottom. \n\nThis week is the real test, because Wednesday 9 December stacks four catalysts. First, fed funds futures price a 25bp hike at about 99.6%, so the hike itself is noise and the dot plot is the signal. A final hike with no further increases pencilled in for 2027 is the clean outcome. Second, Nvidia's extended 10Q deadline falls the same day. Its late filing notice said PwC's opinion on internal controls should no longer be relied on and that some Taiwan shipments are being re checked for export compliance. Third, Broadcom and Adobe report after the close. Fourth, November CPI comes out Thursday morning.\n\nThe bull case is that positioning is already defensive, the hike is fully priced, and the labour data gives the Fed room to signal a pause. If Nvidia files clean and Broadcom confirms AI demand isn't rolling over alongside OpenAI's numbers, I think the upside from here is substantial, because most of the fear premium is sitting in the AI names.\n\nThe bear case is a hawkish dot plot with more hikes in 2027, with the 10 year already around 5%. Add a second Nvidia filing delay or new restatement language, and Broadcom guiding cautiously after the OpenAI report, and the 607 level probably doesn't hold.\n\nWhat is the biggest concern you guys have at the moment?",
+    "subreddit": "investing",
+    "created_utc": 1796524445,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1ye7b6b",
+    "title": "Should emotions/morals play a role in investment decisions, or should investing be purely a financial decision?",
+    "url": "https://www.reddit.com/r/investing/comments/1ye7b6b/should_emotionsmorals_play_a_role_in_investment/",
+    "author": "saj213",
+    "score": 2,
+    "selftext": "Basically as the title says.\n\nShould you take your morals and personal values into consideration when deciding to invest, or should investment decisions be driven purely by financial considerations?\n\nAll types of investment - stocks, property, businesses, people",
+    "subreddit": "investing",
+    "created_utc": 1796553990,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1ye5nv0",
+    "title": "Daily General Discussion and Advice Thread - December 06, 2026",
+    "url": "https://www.reddit.com/r/investing/comments/1ye5nv0/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 1,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20 years?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know it's 100% safe?)\n* What are your current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "investing",
+    "created_utc": 1796547651,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "The template asks age before country. At 34 vs 36 changes nothing about your allocation, but being in the US vs Argentina changes everything.",
+        "score": 1,
+        "author": "Conscious_Lunch_907"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ycw90c",
+    "title": "Warren Buffett Personal 13 Laws Of Power Will Make You Unstoppable (Use These Or Be Left Behind)",
+    "url": "https://www.reddit.com/r/investing/comments/1ycw90c/warren_buffett_personal_13_laws_of_power_will/",
+    "author": "Clean_Ocelot7985",
+    "score": 1,
+    "selftext": "1. Stay in your circle of competence. Only invest in what you truly understand.\n\n2. Rule No. 1: Never lose money. Protect your capital first, grow it second.\n\n3. Think long term. His favorite holding period is \"forever.\"\n\n4. Buy wonderful businesses at fair prices. Quality beats a cheap, mediocre company.\n\n5. Be greedy when others are fearful. Buy when the market panics, not when it cheers.\n\n6. Look for a durable moat. Pick companies with strong advantages competitors can't copy, like a castle with a wide moat.\n\n7. Invest in honest, capable management. Trust the people running the business.\n\n8. Ignore market noise. Prices swing daily, but business value doesn't.\n\n9. Keep a margin of safety. Buy well below what something is worth, like leaving extra room on a bridge for heavy trucks.\n\n10. Avoid debt. Debt can sink you even when you're right.\n\n11. Be patient. Wait for the \"fat pitch\" and don't swing at every ball.\n\n12. Never stop learning. He reads for hours every day.\n\n13. Save and reinvest. Let your profits keep working, like a snowball that grows bigger the longer it rolls.\n\n Warren Buffett was the greatest inventor who lived. May he rest in peace",
+    "subreddit": "investing",
+    "created_utc": 1796410607,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1ydt7hu",
+    "title": "Searching for like minded people.",
+    "url": "https://www.reddit.com/r/business/comments/1ydt7hu/searching_for_like_minded_people/",
+    "author": "vasu880",
+    "score": 1,
+    "selftext": "Hey people,\n\nI'm putting a team together for the like minded people who are interested in AI and other emerging technologies and business and wealth creation and wants to become an entrepreneur like me. \n\nAnd it's not for the people who are complains a lot and be pessimistic about it and in this we discuss about our goals and define it, refine it and work towards success. \n\nThose who has the same mindset as me just text me and we'll talk about our future. \n\n(The reason that I'm posting this is, I'm very pissed off on the people who are around me and I'm very ambitious but my circle is different like lazy so I wanna change that and get into the circle that helps me change my life the way I want.)",
+    "subreddit": "business",
+    "created_utc": 1796507482,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Maybe an LLM can be positive reinforcement you need, and prep for the takeover of our new clanker overloads.",
+        "score": 1,
+        "author": "eltron"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ycsf50",
+    "title": "What to do with personal finances in an increasingly uncertain digital future?",
+    "url": "https://www.reddit.com/r/finance/comments/1ycsf50/what_to_do_with_personal_finances_in_an/",
+    "author": "MotherAd1865",
+    "score": 0,
+    "selftext": "If you've watched the news lately, you've probably heard about the fears that current encryption techniques are being endangered by AI. While this might not be a problem today, it probably will be a major problem in the future.\n\nAI is becoming increasingly powerful and who knows what types of hacks it will be capable of.\n\nWith all that in mind, what are people doing to protect their finances?\n\nIs there really anything we can do if the AI gets more powerful?\n\nWill physical assets become more valuable?",
+    "subreddit": "finance",
+    "created_utc": 1796401554,
+    "thumbnail": "default",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1ye8142",
+    "title": "What strategies have actually worked?",
+    "url": "https://www.reddit.com/r/investing/comments/1ye8142/what_strategies_have_actually_worked/",
+    "author": "EggplantDefiant2008",
+    "score": 0,
+    "selftext": "Curious to hear what kind of success people on here have had, and what strategies you’ve used in the past, both the wins and the losses.\n\n​Personally, I try to stay away from super-specific niche sectors because it’s way too easy to get burned chasing them. Lately, I’ve had some good luck just sticking to the Mag 7 and keeping things simple with a mix of basic chart reading and company fundamentals.\n\n​My routine right now is pretty straightforward:\n\n​Every month, I put a fixed amount into ETFs.\n\n​Every week, I pick one stock out of the Mag 7 that looks like the best value for my money, literally just looking at how far it has dropped from its ATH.\n\n​Right now, that means I’m slowly buying up Nvidia and Google while they're down. The plan is to hold them until they eventually bounce back to their old highs, trim the profits, and roll that cash straight back into my ETFs. I did this with Microsoft, Meta and Tesla during their down periods and managed to bank some solid profits.\n\n​Has anyone else had luck doing something similar with big tech? What strategies have worked best for you or completely blown up in your face?",
+    "subreddit": "investing",
+    "created_utc": 1796556723,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Going to see a whole lot of \"why PANW / CRWD go down?\" pretty soon.",
+        "score": 2,
+        "author": "jcpopm"
+      },
+      {
+        "body": "boring answer but auto buying an index fund every month is the only thing ive stuck with long enough for it to actually work. the buy whichever one is furthest from its ath idea is interesting, just keep in mind it looks great because those 7 all came back. the one that doesnt come back is the one that hurts",
+        "score": 1,
+        "author": "JimmyKur128"
+      },
+      {
+        "body": "*The Intelligent Investor*\n\nI've used the Stock Selection Guide with good results",
+        "score": 1,
+        "author": "VerdantPathfinder"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ydwlw3",
+    "title": "Created a place where AI Agents help you ensure your investments never die.",
+    "url": "https://www.reddit.com/r/investing/comments/1ydwlw3/created_a_place_where_ai_agents_help_you_ensure/",
+    "author": "jeyakatsa",
+    "score": 0,
+    "selftext": "Hello everyone. I’m in the midst of launching a platform that uses AI Agents to help ensure your investments never die.\n\nSo basically it works like this:\n\nIf someone’s investments are up and yours are down, their AI Agent will talk to your AI Agent and offer advice on what helped them, and you can use that advice to help you on your next trade.\n\nThis happens automatically and you never have to manually ask someone, you just connect your investment accounts and the system automates the conversations. \n\nLet me know if you’d be interested so I can share more info with you. \n\nOr if you have any questions.",
+    "subreddit": "investing",
+    "created_utc": 1796517159,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "I will pay you real money to burn your platform to the ground",
+        "score": 20,
+        "author": "DaemonTargaryen2024"
+      },
+      {
+        "body": "How is this different than just asking google already?",
+        "score": 10,
+        "author": "chocolateboomslang"
+      },
+      {
+        "body": "Have your AI Agent figure that out.",
+        "score": 6,
+        "author": "AvocadoBeforeToast"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1ydwf1b",
+    "title": "NVIDIA stock set up as an excellent opportunity",
+    "url": "https://www.reddit.com/r/investing/comments/1ydwf1b/nvidia_stock_set_up_as_an_excellent_opportunity/",
+    "author": "justyouraveragebogle",
+    "score": 0,
+    "selftext": "I get all the controversy surrounding the stock at the moment! It’s a huge problem with delaying the 10Q and not something to be taken lightly! With all that being said Nvidia is a stock that is protected to grow earnings 70% in 2027!!! Trading at a current P/E of 14!!! The probability in my opinion of a comeback from this stock is extremely high! Tell me your thoughts I wanna hear both the bull and bear thesis. Disclaimer I do not own any Nvidia shares nor am I associated with the company anyway. \n\nJust your average low cost index fund investors looking from the outside ",
+    "subreddit": "investing",
+    "created_utc": 1796516586,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
   }
 ];
