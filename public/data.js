@@ -1,75 +1,29 @@
 window.dailyTrends = [
   {
-    "id": "1ydpqqp",
-    "title": "Michael Saylor Owns 4.06% of Total Bitcoin Supply; Material Percentage Bought W/ Debt Currently at Unrealized Loss - Avg Cost 75.4K",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ydpqqp/michael_saylor_owns_406_of_total_bitcoin_supply/",
-    "author": "Cruztd23",
-    "score": 1471,
-    "selftext": "Michael Saylor  Owns 4.06% of Total Bitcoin Supply through Microstrategy Holding Corporation. Currently at roughly 40% loss while still owing considerable portion of debt to debt lenders. \n\nRoughly estimated $20-26 Billion dollar unrealized  loss on his balance sheet. \n\nRoughly 26 years ago Saylor Lost $6 billion in a day. Will history repeat itself in larger fashion? ",
+    "id": "1yfezsw",
+    "title": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yfezsw/inside_nvidias_secret_agreement_with_beijing/",
+    "author": "TorukMaktoM",
+    "score": 689,
+    "selftext": "Nvidia made a \"secret agreement\" in 2020 with the Chinese government that helped state-controlled companies circumvent U.S. export controls and buy thousands of its chips, Chinese corporate and government filings show.\n\nThe giant U.S. chipmaker didn't tell investors about the agreement until more than three years later and still hasn't disclosed everything including that the deal contained a guarantee that Nvidia would promise \"not to onshore critical technology to the United States\" from a firm in Israel that Nvidia had bought.",
     "subreddit": "StockMarket",
-    "created_utc": 1796498223,
-    "thumbnail": "https://preview.redd.it/xposn6fkjs5i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=2a61fd7d791184d47378c6055ed38bcd52e22e49",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
-    "id": "1yeddff",
-    "title": "Breaking: Attorney General Blanche says DOJ has no evidence Nvidia or Jensen Huang committed crimes",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1yeddff/breaking_attorney_general_blanche_says_doj_has_no/",
-    "author": "Broke_BruceWaynee",
-    "score": 433,
-    "selftext": "Attorney General Todd Blanche [said on Sunday](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) that the Justice Department has no evidence that Nvidia ([NVDA](capacitor://stockanalysis.com/stocks/nvda/)) or CEO Jensen Huang committed any crimes.\n\nAsked on ABC's \"This Week\" whether the department has evidence of a crime by Huang or Nvidia, [Blanche said](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) the answer \"is absolutely not. We don't.\"  \nHe [told host George Stephanopoulos](https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442) that the department has \"multiple investigations going\" into \"all kinds of companies that might be violating our export laws.\" Nvidia has helped with those probes, he said.  \nBlanche [also said](https://www.reuters.com/technology/blanche-says-us-is-investigating-nvidia-because-who-they-are-2026-12-06/) the department is looking into Nvidia, \"not because of potential crimes they've committed, but because of who they are and other companies that they deal with.\" He called Nvidia a cooperative partner and a good corporate citizen.\n\nHis remarks back up what Trump said on November 23, the day Nvidia's board [brought Huang back as CEO](capacitor://stockanalysis.com/news/nvidia-reinstates-jensen-huang-as-ceo/). Trump [told CNBC](https://www.cnbc.com/2026/11/23/cnbc-transcript-president-donald-trump-speaks-with-cnbcs-eamon-javers-and-squawk-on-the-street-today.html) that the department \"did a pretty good investigation\" and that Huang was \"exonerated.\"  \nOther inquiries are still open. Nvidia's board has been investigating Huang since November 8, and its review includes possible breaches of export control rules. That probe [delayed Nvidia's quarterly report](capacitor://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/) on Friday.  \nIn Congress, senators from both parties [questioned Huang](capacitor://stockanalysis.com/news/huang-senate-banking-hearing-geopolitics/) on Thursday, December 3. They pressed him on his affair with Alice Huang, a former executive of Singapore's Megaspeed whom US officials link to Chinese intelligence.\n\nHuang now faces a [classified hearing](https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/) of the House Intelligence Committee on Thursday, December 10. A day earlier, Nvidia's extended deadline for the 10-Q runs out.\n\nNvidia shares closed 7.8% lower on Friday and fell another 3.7% in after-hours trading. Blanche spoke with markets closed for the weekend.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796572755,
-    "thumbnail": "self",
+    "created_utc": 1796678430,
+    "thumbnail": "https://external-preview.redd.it/B1n55UR5Cx5vAGv6rRDeDnM8UAdNFqY56SBknVOvJsU.jpeg?width=140&height=73&auto=webp&s=9ba03e79e646eb53dbeb157664fcbad217f206f1",
     "top_comments": [
       {
-        "body": "😂 why are you down voted..... spot on ",
-        "score": 2,
-        "author": "Musclenervegeek"
+        "body": "This is all hilarious. Wonder who he pissed off. Seems like most of what this dude did screamed he was up to no good. Weird that it’s ALL COMING OUT AT ONCE",
+        "score": 61,
+        "author": "TheBobbestB0B"
       },
       {
-        "body": "...nothing at all.\n\n...nothing at all.\n\n...nothing at all.",
-        "score": 2,
-        "author": "BaronGrackle"
+        "body": "I don’t know why you are being downvoted. This was from 2020 which there were no export controls at all. The goal was to ultimately keep production in Israel. Rather than onshoring to the US",
+        "score": 29,
+        "author": "OkReference518"
       },
       {
-        "body": "He explicitly denied any quid pro quo with Trump and denied that Nvidia's ballroom donation was connected to government decisions. He acknowledged that chips were likely being smuggled into China, not that he knowingly facilitated it. He admitted to not disclosing his relationship with Alice Huang, but maintained that he acted on legal advice. You can question his credibility and argue that these circumstances warrant further investigation but that's fundamentally different from claiming he admitted to committing crimes. Where, specifically, in his testimony did he admit to criminal conduct rather than conduct you're interpreting as criminal? ",
-        "score": 2,
-        "author": "exponentials"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yeo1zm",
-    "title": "For the first time, Sunday night is opening night for Nasdaq and NYSE Arca’s new 23-hour trading week. Here’s what changes tonight",
-    "url": "https://www.reddit.com/r/investing/comments/1yeo1zm/for_the_first_time_sunday_night_is_opening_night/",
-    "author": "Normal_Job_2660",
-    "score": 249,
-    "selftext": "At **6 p.m. Pacific / 9 p.m. Eastern tonight**, Nasdaq and NYSE Arca open for the first Sunday session of their new trading week. The exchanges will run **23 hours a day, five days a week**. If market-moving news breaks over the weekend, investors whose brokers offer overnight access can trade shares that evening. Those trades count toward Monday.   \nSome brokers already let people trade on Sunday nights through private venues. What changes tonight is that two major exchanges will also match buyers and sellers overnight and publish those prices on public market feeds.   \n**The hours, in Pacific time:** Trading starts Sunday at **6 p.m.** and runs through Friday at **5 p.m.**, with a one-hour break from **5 to 6 p.m. Monday through Thursday**. Friday night and Saturday stay closed. The regular opening bell still rings at **6:30 a.m.** on trading days.   \nI’m curious what 23-hour trading will do to volume. In the second quarter, just **0.8% of total trading volume** happened overnight. If Sunday nights get busy, are those extra trades people wouldn’t have made, or are people just moving their Monday orders up a few hours?  \nIf big news broke this weekend, would you trade Sunday night or wait to see where prices settle after Monday’s opening bell?",
-    "subreddit": "investing",
-    "created_utc": 1796600123,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "I got down voted in another thread for saying this, but I have to question what effect this will have on trading as it relates to all the announcements, FOMC, earnings calls, etc that have traditionally been scheduled after closing to let the news sink in before trading decisions get made the next trading day.",
-        "score": 225,
-        "author": "Penguin_Life_Now"
-      },
-      {
-        "body": "more volatility, more opportunities to lose money",
-        "score": 176,
-        "author": "SellingFD"
-      },
-      {
-        "body": "1982\n\nThat's when the S&P futures started trading 23 hours a day. Shortly after that the entire world financial markets blew up. Err no nothing happened.\n\nThis news hype gets really silly sometimes, or all the time.",
-        "score": 78,
-        "author": "1UpUrBum"
+        "body": "Remember fang fang? Jensen is now know as Huang Huang, spyho. ",
+        "score": 22,
+        "author": "mymomknowsyourmom"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
@@ -105,33 +59,100 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-07",
+    "savedAt": {
+      "_seconds": 1796669750,
+      "_nanoseconds": 421000000
+    }
+  },
+  {
+    "id": "1yfxmdl",
+    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yfxmdl/trump_faced_up_to_104_million_in_nvidialinked/",
+    "author": "TorukMaktoM",
+    "score": 382,
+    "selftext": "President Donald Trump’s investments in Nvidia and 24 companies tied to the chipmaker would have gained as much as $38.5 million on the day CEO Jensen Huang was reinstated, according to a CNBC analysis that assumes his holdings have remained unchanged since September.\n\nNvidia-linked investments accounted for as much as a quarter of Trump’s disclosed stock portfolio at the end of 2025, underscoring his financial exposure to the AI boom his administration champions.\n\nThe Trump family’s financial ties to Nvidia extend beyond public stocks: The chipmaker and 1789 Capital, where Donald Trump Jr. is a partner, have backed at least 10 of the same companies.\n\nThe White House said that Trump’s investments are independently managed and that neither he nor his family can influence trading decisions. CNBC found no evidence that Trump’s financial interests drove his intervention.",
+    "subreddit": "StockMarket",
+    "created_utc": 1796737395,
+    "thumbnail": "https://external-preview.redd.it/6q5nJuu3tN3Ys9GPW8o8mbpxovltxscYof_PLgRishs.jpeg?width=140&height=78&auto=webp&s=4bdcbf60c35cf5469d44ee1c6b2e9b5d521863e8",
+    "top_comments": [
+      {
+        "body": "This is market manipulation played at the highest levels of that time-honoured game. \n\nSure Trump is not logging in to his Robinhood account to make that trade himself, someone else does it for him. What's the diff. \n\n",
+        "score": 71,
+        "author": "yoursandforever"
+      },
+      {
+        "body": "The stock is back down those loses are back unless he sold at the top.",
+        "score": 28,
+        "author": "NoRiskNoGainz"
+      },
+      {
+        "body": "You know your president, he sold when he asked Jensen to be reinstated ",
+        "score": 26,
+        "author": "Skibity"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   },
   {
-    "id": "1yepclz",
-    "title": "Why is everyone freaking out about 23 hour trading? Many stocks have had 24 hour trading for years",
-    "url": "https://www.reddit.com/r/investing/comments/1yepclz/why_is_everyone_freaking_out_about_23_hour/",
-    "author": "SlartibartfastMcGee",
-    "score": 81,
-    "selftext": "I can trade stocks from AAPL to RKLB to AMD 24 hours a day on Robinhood and other brokers. \n\nFutures have also been traded 23 hours a day for years, and at this point most stocks mirror indices save for specific catalysts that won’t be happening outside normal trading hours.  \n\nThis all seems like a minor issue. ",
-    "subreddit": "investing",
-    "created_utc": 1796603668,
+    "id": "1yffv33",
+    "title": "Tesla just gave back its entire SpaceX merger rally in one session, closed -10.4% at $368",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yffv33/tesla_just_gave_back_its_entire_spacex_merger/",
+    "author": "SpecGroup",
+    "score": 124,
+    "selftext": "So the Tesla/SpaceX talks are dead. Both filed 8-Ks Monday saying they couldn't agree on terms \"including valuation\", and Tesla's special committee is dissolved.\n\nWhat gets me is how cleanly the whole run-up got erased. TSLA closed at $385 on Nov 23, right before the reports that both sides had picked directors to run the talks. It got up to $424.76 last Thursday. Monday it closed at $368.12, so not only is the merger premium gone, it's below where the run started. Yahoo has it at roughly $168B of market cap gone, the biggest dollar drop Tesla has ever had.\n\nSPCX actually opened green and was up close to 4% at one point, then faded to -2.9%. I'd have expected SpaceX holders to be happier about avoiding dilution, but the whole tape was ugly, Nasdaq -1.5% and NVDA -5.7%.\n\nDan Ives reckons Tesla needed to be above $475 for a deal to get done, which is almost 30% from here.\n\nDoes anyone actually think this comes back in six months at a lower price, or is the merger premium gone for good now?",
+    "subreddit": "StockMarket",
+    "created_utc": 1796680669,
     "thumbnail": "self",
     "top_comments": [
       {
-        "body": "Reddit freaks out constantly about almost everything. Whether justified or not. ",
-        "score": 193,
-        "author": "bear_Prune8771"
+        "body": "Staircase up, elevator down\n\nClassic.\n\nAlso dan Ives has a single tune. And it's the tune of an idiot",
+        "score": 42,
+        "author": "Tay_Tay86"
       },
       {
-        "body": "I would reply to this, but I only respond during market hours.",
-        "score": 96,
-        "author": "leontes"
+        "body": "The advisors to Spacex were Goldman and Morgan Stanley. They did the ipo so I think the idea of harming a huge chunk of clients who bought the ipo with a poorly priced merger weighed on their advice. \n\nTesla has car sales and rhe battery thing is cool. The robotaxi is much smaller than anyone thinks and a huge cash sink to get it off the ground.   \n  \nThe robots are cool but bipeds? Comstantly re aligning the sensors? Amazon has a million working robots and I don’t think it added a trillion to their valuation. just my scattered thoughts. ",
+        "score": 18,
+        "author": "Pure_Spinach327"
       },
       {
-        "body": "Not \"everyone\". You only notice the few who are because they post about it.",
-        "score": 35,
-        "author": "cdude"
+        "body": "Musk is the most overt conman in the history of conmen, yet here we are...again. ",
+        "score": 12,
+        "author": "ResponsibleWater1697"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1yfb5a4",
+    "title": "Every Dec Fed hike since 2015 came after a Nov jobs gain of 90k or more. This Nov was - 6k",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yfb5a4/every_dec_fed_hike_since_2015_came_after_a_nov/",
+    "author": "dagilisek",
+    "score": 37,
+    "selftext": "Before 2026, the lowest Nov payroll number ahead of a Dec hike was +90k, in 2018. The others were 2015 +229k, 2016 +18k, 2017 +223k and 2022 +303k (blue dots on the charts, 2026 in red). This year it's -6k.\n\nCPI is 3.7%, against 0.2% to 2.5% for the 2015 to 2018 hikes and 7.7% in 2022. Unemployment is 4%, down from 4.5% a year ago, and the upper bound has been 4% since the Sep 17 hike. The FOMC decides Dec 9.\n\nIf they hike again, jobs are the odd one out and inflation sits inside the old range. One soft payroll print or CPI still at 3.7%, which should the Fed weigh more?",
+    "subreddit": "StockMarket",
+    "created_utc": 1796669260,
+    "thumbnail": "https://preview.redd.it/4txh4z35o66i1.png?width=140&height=106&auto=webp&s=5de04438395cbf78b6397ff633de9fb60992b33b",
+    "top_comments": [
+      {
+        "body": "They are 100% hiking 25bps. Pray for your sanity they don’t hike 50bps",
+        "score": 45,
+        "author": "A_Credo"
+      },
+      {
+        "body": "Seems like you're cherry picking numbers only going back to 2015. We had pretty low inflation up until Covid. This inflation is concentrated heavily in energy too, so largely unaffected by job growth signaling a 'hot' economy. This is why the Fed is screwed, when you have inflation due to energy costs and also a faltering economy, it's called stagflation and they are kind of damned whether they raise interest rates or not.\n\nIt's pretty analogous to the late 1970s. ",
+        "score": 19,
+        "author": "artbystorms"
+      },
+      {
+        "body": "Just because this happened every time since 2015 doesn't mean anything. We have a new chair, and inflation has been too high for too long. Part of me just wants the fed to rip the bandaid off and do a 50-75 to get this under control and back to their target of 2%.",
+        "score": 12,
+        "author": "Altruistic-Package11"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
@@ -167,115 +188,12 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yetyg0",
-    "title": "Wall Street’s New 23-Hour Trading Day Gets Underway in Asia",
-    "url": "https://www.reddit.com/r/investing/comments/1yetyg0/wall_streets_new_23hour_trading_day_gets_underway/",
-    "author": "confused_boner",
-    "score": 15,
-    "selftext": "Title: Wall Street’s New 23-Hour Trading Day Gets Underway in Asia\n\nAuthor: Abhishek Vishnoi\n\nPublished: 2026-12-06\n\nSource Link: [https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia](https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia)\n\n\n\n\\---\n\n\n\nTakeaways by Bloomberg\n\n\\- Wall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.\n\n\\- Technology stocks, particularly those tied to artificial intelligence, drew the strongest interest early in the session, with Nvidia Corp. leading traded by value and its shares falling as much as 3.7%.\n\n\\- Major US stock exchanges are switching to 23-hour trading, five days a week, marking a significant expansion of access to American shares for investors, particularly in Asia.\n\n\n\n\\---\n\n\n\nWall Street’s new overnight trading session kicked off on Monday in Asia, giving the region’s investors their first opportunity to buy and sell American shares on major US exchanges during regular business hours.\n\n\n\nTechnology stocks, particularly those tied to artificial intelligence, drew the strongest interest early in the session. Nvidia Corp. led traded by value, with its shares falling as much as 3.7% as the crisis engulfing the world’s largest chipmaker deepened. Micron Technology Inc., Sandisk Corp. and Anthropic PBC were among the other most active stocks.\n\n\n\nMajor US stock exchanges are switching to 23-hour trading, five days a week, marking a significant expansion of access to American shares for investors, particularly in Asia. Wall Street’s new overnight session will run from 10 a.m. to around 5 p.m. Singapore time.\n\n\n\nThe first few days will offer a glimpse of how investors and intermediaries are adapting to the new session. Trading volumes are expected to build gradually, with attention also focusing on which stocks attract the most interest, how pricing and liquidity compare with those during regular US trading hours, and whether institutional investors are stepping in.\n\n\n\n“What we will be looking for, particularly in the first few sessions is how messaging is keeping up, how infrastructure is keeping up,” NYSE Group President Lynn Martin said in an interview on Bloomberg TV. “We are initially seeing some of the names you would expect particularly given the news cycles over the weekend trading, although, trading is going to be light as you would expect in these first few days.”\n\n\n\nThe expansion brings the weight of established exchanges to an overnight US market served until now by alternative trading systems, where Asian investors have become increasingly active in recent years. They will now have more opportunities to respond in real time to corporate earnings, economic data and geopolitical developments on both sides of the Pacific.\n\n\n\nThe overlap in exchange trading hours could also further tighten the links between US and Asian equities, already strengthened by the global AI boom. While moves in Nvidia and other US technology stocks often set the tone for trading in Asia, earnings and share-price swings for Samsung Electronics Co., SK Hynix Inc. and Taiwan Semiconductor Manufacturing Co. have also influenced trading on Wall Street.\n\n\n\nNvidia’s stock fell as much as 3.7% before paring declines to about 1.5%. More than $460 million worth of the company’s shares changed hands. After more than 14 hours of congressional testimony last week, Chief Executive Officer Jensen Huang will head back to Washington for more questions on his role in a widening scandal that threatens to undermine his and his company’s leadership of the AI industry.\n\n\n\nSecurity software and quantum-computing stocks also rose in overnight trading after Anthropic and OpenAI said Saturday that they will accelerate their systems’ migration to post-quantum cryptography standards by the end of the first half of 2027.\n\n\n\nA gauge of Asian equities dropped about 1%, led by tech stocks, and US index futures traded lower as investors weighed the broader outlook for the AI trade. That’s after US stocks slid in Friday’s regular session, with the S&P 500 Index losing 1.5% and the Nasdaq 100 Index slumping 2.6%.\n\n\n\n“23/5 will bring some price discovery forward on news flow,” said Adil Virani, head of cash equities for Asia at BNP Paribas. “Investors will be able to decide how much risk to adjust immediately and how much to leave for the US open.”\n\n\n\nTechnology stocks are likely to remain a key focus for Asian retail investors trading in the new overnight US session, given their growing influence over global equity markets in recent years.\n\n\n\n“I’m mostly watching stocks such as Nvidia and Anthropic that determine the AI trend,” said Kim Yesung, a 30-year-old product designer living in Seoul who has been trading US stocks since 2019. “I’ll still pay more attention at night-time because that’s when US market news breaks and data are released. “If there’s a big issue, I’ll do a lot of trading during the daytime,” he said by phone.\n\n\n\nOver in Japan, Takahiro Shinozaki, a retail investor, said the extended trading hours will make US equities “more and more relevant” for Japanese investors. “I’m considering starting to trade them myself next year,” he said.\n\n\n\nOne concern among market watchers is thinner liquidity during overnight hours until trading volumes reach critical mass. With fewer buyers and sellers in the market, even relatively small orders can move share prices, while wider gaps between bid and ask prices can make trading more costly.\n\n\n\nSBI Securities Co., one of Japan’s biggest online brokers, delayed the start of 23-hour trading of US stocks to mid-December, citing the need to conduct more testing on displaying Nasdaq price data.\n\n\n\nMeanwhile, operators of existing overnight trading venues are welcoming the entry of US exchanges, betting it will expand the market by attracting more participants rather than diverting business from their platforms.\n\n\n\nJason Wallach, chief executive officer at Bruce Markets LLC, and Matt Fuchs, executive vice president at OTC Markets Group, said they expect more brokers to enter the market, boosting trading volumes and liquidity. Blue Ocean Technologies LLC’s Chief Executive Officer Brian Hyndman sees interest from institutional investors growing as the overnight trading ecosystem matures.\n\n\n\nOvernight trading has been on the rise. The value of US shares changing hands overnight averaged $7.4 billion a day in August, up 249% from a year earlier, according to Securities and Exchange Commission data. While that represented less than 1% of overall US equity trading by value, Bloomberg Intelligence’s Larry Tabb expects the proportion to roughly double over the next six to 12 months.\n\n\n\nForeign accounts made up 37% of overnight share volume in the second quarter, compared with 10% during regular trading hours, according to SEC data.\n\n\n\nAsia has been a major driver of overnight trading. A 2025 academic paper, citing information from Blue Ocean, estimated that retail brokerages in the Asia-Pacific region accounted for about 80% of trading volume on Blue Ocean ATS, then the dominant overnight trading venue.\n\n\n\nAnd the region’s appetite for American shares extends well beyond trading. Asian investors hold more than $4.5 trillion in US equities, having bought a net $350 billion over the past 12 months, according to BNP Paribas SA.\n\n\n\n“Ultimately, this move gets rid of a major barrier to access, which is time zones,” said Yaki Razmovich, managing director for Singapore and Asia at eToro Group. “The change may also encourage investors to think more globally and respond more quickly to developments across markets.”",
-    "subreddit": "investing",
-    "created_utc": 1796617663,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "Nobody asked for this except the venues and the brokers. Interactive Brokers and Robinhood get paid on flow whether the book is deep or a puddle, and Nvidia moving 3.7% while half the desks are asleep is not price discovery.",
-        "score": 7,
-        "author": "Affectionate-Bat1693"
-      },
-      {
-        "body": "Ok question… where does one actually follow it when it’s off hours? I looked at my normal app plus like 5 others and nowhere seems to have any prices updated since close on the4th?",
-        "score": 4,
-        "author": "ninjagorilla"
-      },
-      {
-        "body": "I'll be honest, I never really looked into it at all, but knew it was coming and thought for fun I'd watch the first new US hour. But everything is also still just normal for me? did I sniff too much gas and missing something or what's the deal here?",
-        "score": 3,
-        "author": "NuclearSiloForSale"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ye9p01",
-    "title": "Is High-rising Sovereign Debt Really Just Reckless Spending And Irrelevant To The Stock Market?",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1ye9p01/is_highrising_sovereign_debt_really_just_reckless/",
-    "author": "Designer_Donkey_7743",
-    "score": 11,
-    "selftext": "Is the global economy sliding toward an all-out crisis? Critics routinely fault governments from Washington and Tokyo to Beijing and European capitals for over-leveraging, yet blaming fiscal irresponsibility alone misses a deeper truth: the root of the debt crisis lies in a chronic shortage of real economic growth. Governments borrow heavily to plug fiscal holes largely because sluggish underlying growth leaves them without steady tax revenues.\n\nEven before the 2008 subprime crisis, and especially after the dot-com bust, growth across major economies relied heavily on financial deepening, credit expansion, and globalization’s demographic dividends rather than breakthroughs in total factor productivity. After 2008, structural rigidity, aging populations, and slowing productivity left economies short of endogenous growth, turning swelling deficits into the opium keeping the machinery running.\n\nPolicymakers reached for liquidity to buy time. Bernanke’s quantitative easing and \"helicopter money\" framework tried to force short-term aggregate demand through monetary injection, yet printing money cannot generate technological breakthroughs or institutional reform. Instead, ultra-loose policy distorted asset prices, widened inequality, gave governments cover to keep borrowing, and kicked structural fixes down the road. \n\nSomebody like Fed Chair Kevin Warsh hopes that AI will save the day. But it still faces a hard test: if AI boosts efficiency while shrinking labor’s share of income, raising unemployment, or keeping wages flat, weaker consumer demand and muted tax receipts will do little to shrink massive debt loads. Anyway, people focus on the supply side, while the real problem is on the demand side.\n\nMeanwhile, sovereign debt has climbed to precarious heights while fiscal and monetary policy spaces are squeezed nearly to the limit, and global economies remain tightly intertwined. A slight rate adjustment by the Bank of Japan can rattle global carry trades, China’s massive structural overcapacity presses on global trade and supply chains, and geopolitical fragmentation has hollowed out multilateral coordination. Decision-makers keep leaning on familiar playbooks rather than confronting hard trade-offs, and that is pushing a fragile wall of debt forward until a shock tests an nearly empty policy toolbox.\n\nHowever, the stock market seems careless. Is sovereign debt really less relevant to the equity market? I am curious about that.",
-    "subreddit": "StockMarket",
-    "created_utc": 1796562466,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "that's basically the sectoral balances idea, if households and companies all net save then somebody has to net borrow. doesn't mean any debt level is fine though, just why the gov side can't easily shrink while everyone else saves",
-        "score": 2,
-        "author": "BuyTheDipWeekly"
-      },
-      {
-        "body": "Debt level by itself isn't what usually hits stocks, the channel is interest rates. If investors demand more yield to keep lending to a government, that pushes up the rates used to discount everything else, and stock valuations tend to feel that, especially for companies whose profits are far in the future. Governments also spend a growing share of their budgets on interest, which limits what they can do in a downturn. So it's not irrelevant, but it tends to matter slowly and then suddenly, and the timing is very hard to call.",
-        "score": 2,
-        "author": "konkt_ai"
-      },
-      {
-        "body": "You have to be really strong now. If you save money and all the other households and the companies also save money who should go into debt and hold the other position to your savings? Only the gov is left. Either the gov goes into debt or the entire economy collapses ",
-        "score": 2,
-        "author": "Oszilat68"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yebmoo",
-    "title": "Bumping rates 15% killed 90% of my scope creep",
-    "url": "https://www.reddit.com/r/business/comments/1yebmoo/bumping_rates_15_killed_90_of_my_scope_creep/",
-    "author": "harmonious_scenario",
-    "score": 11,
-    "selftext": "Used to spend hours tweaking contract terms to stop clients from nickel-and-diming every deliverable. Never really worked. \n\nFinally raised prices by 15% across the board six months back. Expected pushback... instead, the bargain hunters vanished and the new clients barely blink at invoices. They respect the timeline, send assets on time, and don't treat a quick email like an open tab. \n\nTurns out price is the best filter you've got, man. Wish I hadn't waited two years to test it.",
-    "subreddit": "business",
-    "created_utc": 1796568142,
-    "thumbnail": "self",
-    "top_comments": [],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
-  },
-  {
-    "id": "1yelfyg",
-    "title": "Best way to manage my money, given my age/goals",
-    "url": "https://www.reddit.com/r/investing/comments/1yelfyg/best_way_to_manage_my_money_given_my_agegoals/",
-    "author": "BakerStReject",
-    "score": 10,
-    "selftext": "Hi there, hoping to get some financial advice from this sub\n\n40, never married, no kids. Not really looking to, but not against it\n\nAmerican citizen but live in Romania (dual citizen). COL very low. Not really against the idea of living in the States again, just find it too expensive\n\nI work online, income is about $4k a month (after taxes). I am a committed Boglehead for years, so I put $2k into the S&P and then use the remaining $2k for monthly expenses (rent, food, travel, entertainment, transport, etc)\n\nPretty good with saving money, and maximizing credit card points, HYSA, and of course weekly auto-DCA\n\nThis is my current spread:\n\n* $200k in S&P: I don’t touch this, don’t look at it\n* $200k in a 4% no-penalty CD, auto-renew\n* $10k in liquid HYSA for emergencies\n* $2k in Romanian bank (no interest)\n* About $2k in crypto (don’t really care about it)\n\nShould I spread this any differently? I feel like I have too much in the CD. I was thinking of buying Israeli bonds (no political discussion please), because they are issued in dollars and are currently at 6%. Or should I just move the $200k all into the S&P? \n\nI would ideally like to retire in five years, probably the Philippines. Or 10, if I stay in Romania and budget well\n\nThanks!",
-    "subreddit": "investing",
-    "created_utc": 1796593010,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "50% of your savings in a CD is probably excessive.  Would probably work on shifting some of that into the S&P",
-        "score": 3,
-        "author": "dbandroid"
-      },
-      {
-        "body": "CD investments seem a bit too much. I usually set aside enough cash for 1-2 years' living expenses. CD investments i kinda like bonds, but with similar/lower profit rate, I would probably invest more into SPY500, maybe some into VGT as well.",
-        "score": 2,
-        "author": "Confuriously"
-      },
-      {
-        "body": "> scared of dumping a lump sum that big.\n\nSo, ... don't.  As /u/dbandroid suggests, transfer some amount monthly until you're more satisfied with your allocation.  Stop at any time.  Put in a (smaller) lump sum if the mood so strikes you or you see a buying opportunity.\n\nAll-or-nothing, 0-or-100%, black-or-white are NEVER your only two options -- in life as well as in investing!!",
-        "score": 2,
-        "author": "DeeDee_Z"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-07",
+    "savedAt": {
+      "_seconds": 1796669751,
+      "_nanoseconds": 590000000
+    }
   },
   {
     "id": "1yf1em5",
@@ -306,53 +224,11 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1yf2t24",
-    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
-    "url": "https://www.reddit.com/r/StockMarket/comments/1yf2t24/new_york_times_co_to_buy_letterboxd_for_330/",
-    "author": "Luka77GOATic",
-    "score": 8,
-    "selftext": "“The New York Times Company said on Monday that it had reached a deal to acquire Letterboxd, a popular social network for film lovers, for $330 million, adding to a growing portfolio of products and services beyond its flagship news report.\n\nThe deal, which is scheduled to close by early next year, would bring 35 million monthly users to The Times’s family of products, substantially expanding the reach of its digital advertising business.\n\nAcquiring Letterboxd is part of a yearslong strategy by The Times to buy and build popular subscription and advertising products to complement its core news offering. The Times has 13.8 million paid subscribers, among the most of any publisher in the United States.”\n\nSource: https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
-    "subreddit": "StockMarket",
-    "created_utc": 1796649034,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "I’m impressed with how the NYT has adjusted to this digital age and how successful their strategy has been.\n\nThe NYT is the only news sub I pay for alongside the SMH (Sydney Morning Herald, in some ways Australia’s version of the NYT with them actually still employing investigative journalists). ",
-        "score": -1,
-        "author": "Luka77GOATic"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
-    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
-  },
-  {
-    "id": "1ye5nv0",
-    "title": "Daily General Discussion and Advice Thread - December 06, 2026",
-    "url": "https://www.reddit.com/r/investing/comments/1ye5nv0/daily_general_discussion_and_advice_thread/",
-    "author": "AutoModerator",
-    "score": 1,
-    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20 years?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know it's 100% safe?)\n* What are your current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
-    "subreddit": "investing",
-    "created_utc": 1796547651,
-    "thumbnail": "self",
-    "top_comments": [
-      {
-        "body": "The template asks age before country. At 34 vs 36 changes nothing about your allocation, but being in the US vs Argentina changes everything.",
-        "score": 1,
-        "author": "Conscious_Lunch_907"
-      }
-    ],
-    "summary_he": "תקציר לא זמין (שגיאת AI)",
-    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
-    "dateString": "2026-12-06",
+    "dateString": "2026-12-07",
     "savedAt": {
-      "_seconds": 1796570945,
-      "_nanoseconds": 658000000
+      "_seconds": 1796669754,
+      "_nanoseconds": 399000000
     }
   },
   {
@@ -374,28 +250,188 @@ window.dailyTrends = [
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
     "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-07",
+    "savedAt": {
+      "_seconds": 1796669755,
+      "_nanoseconds": 759000000
+    }
+  },
+  {
+    "id": "1yfym0n",
+    "title": "How should investors price Chinese regulatory commitments by major American tech companies?",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yfym0n/how_should_investors_price_chinese_regulatory/",
+    "author": "Status_Pool_54",
+    "score": 14,
+    "selftext": "Historical examples, not new deals or a claim that the companies are controlled by the CCP. The graphic compresses different arrangements: merger approvals versus Apple's reported investment commitment. NVIDIA and Broadcom had public conditions as well as confidential provisions; calling the conditions simply undisclosed is incomplete.\n\n  \nThe investing question: how much should China-related supply, interoperability and market-access commitments affect these companies' risk premiums? They can preserve revenue access while limiting commercial flexibility, but these old examples alone are not a buy/sell signal.\n\n  \nSources:\n\n[https://www.reuters.com/markets/deals/broadcom-plans-close-69-billion-vmware-deal-wednesday-2023-11-21/](https://www.reuters.com/markets/deals/broadcom-plans-close-69-billion-vmware-deal-wednesday-2023-11-21/)\n\n[https://www.reuters.com/technology/china-conditionally-approves-amds-35-bln-deal-xilinx-2022-01-27/](https://www.reuters.com/technology/china-conditionally-approves-amds-35-bln-deal-xilinx-2022-01-27/)\n\n[https://www.theguardian.com/technology/2021/dec/07/apple-china-deal-tim-cook](https://www.theguardian.com/technology/2021/dec/07/apple-china-deal-tim-cook)",
+    "subreddit": "StockMarket",
+    "created_utc": 1796740097,
+    "thumbnail": "https://preview.redd.it/7m5ce52nic6i1.png?width=140&height=78&auto=webp&s=ecbb8293f99d8c63515dfec40fc53c7481c9bd95",
+    "top_comments": [
+      {
+        "body": "China has spent a decade or more building leverage over US companies.\n\nIt’s the same MAD doctrine, mutually assured destruction. All the Trump shenanigans about China and Rubio China hawking, there’s not much difference between the restrictions on China in the last 5 years. We’ve basically reached peak China banning. Whatever trades left with China is either essential or comes under the shield mutually assured destruction.\n\nAlso, people forget US companies make more revenue in China than Chinese companies make in US.\n\nApple: 80B\n\nWalmart: 25B\n\nTesla: 20B\n\nQualcomm: 20B\n\nBoeing: 5B\n\nRTX: 5B\n\nP&G: 6B\n\nEste Lauder: 3B",
+        "score": 4,
+        "author": "advancedBison2"
+      },
+      {
+        "body": "I think the main issue from China was that Huawei was already one of the biggest customers of Mellanox, and the infiband technology which Nvidia bought was advanced in collaboration with Huawei (new edge computing flows, new applications for infiband), in 2016 Huawei-Mellanox worked together on this. \n\nI think in the end it was Huawei who were hard done by this deal, and made Nvidia into this giant that Huawei could have been if not for this deal.",
+        "score": 2,
+        "author": "Status_Pool_54"
+      },
+      {
+        "body": "How should retail investors price it in? Personally I'm a fan of throwing darts at a board, or spinning a wheel.\n\nHow do institutional investors price it in? I don't think they are much better off than us given the lack of transparency, consistency and accountability regarding how our technolords or the U.S. government or chinese government operates",
+        "score": 0,
+        "author": "ProofByVerbosity"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
     "comments_summary_he": "סיכום תגובות לא זמין כרגע."
   },
   {
-    "id": "1yeyjfp",
-    "title": "Daily General Discussion and Advice Thread - December 07, 2026",
-    "url": "https://www.reddit.com/r/investing/comments/1yeyjfp/daily_general_discussion_and_advice_thread/",
-    "author": "AutoModerator",
-    "score": 5,
-    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\nPlease consider consulting our FAQ first - [https://www.reddit.com/r/investing/wiki/faq](https://www.reddit.com/r/investing/wiki/faq) And our [side bar](https://www.reddit.com/r/investing/about/sidebar) also has useful resources.\n\nIf you are new to investing - please refer to Wiki - [Getting Started](https://www.reddit.com/r/investing/wiki/index/gettingstarted/)\n\nThe reading list in the wiki has a list of books ranging from light reading to advanced topics depending on your knowledge level. Link here - [Reading List](https://www.reddit.com/r/investing/wiki/readinglist)\n\nThe media list in the wiki has a list of reputable podcasts and videos - [Podcasts and Videos](https://www.reddit.com/r/investing/wiki/medialist)\n\nIf your question is \"I have $XXXXXXX, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20 years?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know it's 100% safe?)\n* What are your current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer.\n\nCheck the resources in the sidebar.\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
-    "subreddit": "investing",
-    "created_utc": 1796634018,
+    "id": "1yf2t24",
+    "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yf2t24/new_york_times_co_to_buy_letterboxd_for_330/",
+    "author": "Luka77GOATic",
+    "score": 8,
+    "selftext": "“The New York Times Company said on Monday that it had reached a deal to acquire Letterboxd, a popular social network for film lovers, for $330 million, adding to a growing portfolio of products and services beyond its flagship news report.\n\nThe deal, which is scheduled to close by early next year, would bring 35 million monthly users to The Times’s family of products, substantially expanding the reach of its digital advertising business.\n\nAcquiring Letterboxd is part of a yearslong strategy by The Times to buy and build popular subscription and advertising products to complement its core news offering. The Times has 13.8 million paid subscribers, among the most of any publisher in the United States.”\n\nSource: https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+    "subreddit": "StockMarket",
+    "created_utc": 1796649034,
     "thumbnail": "self",
     "top_comments": [
       {
-        "body": "The irony of the BTC fall: the risks to RSA encryption are COMPLETELY sci-fi still, but all it took was something stupid to make enough crypto investors look down and realize had walked off a cliff long long ago.  You love to see it. But does anyone here still think that AI is close to cracking crypto?",
+        "body": "I’m impressed with how the NYT has adjusted to this digital age and how successful their strategy has been.\n\nThe NYT is the only news sub I pay for alongside the SMH (Sydney Morning Herald, in some ways Australia’s version of the NYT with them actually still employing investigative journalists). ",
+        "score": -1,
+        "author": "Luka77GOATic"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע.",
+    "dateString": "2026-12-07",
+    "savedAt": {
+      "_seconds": 1796669754,
+      "_nanoseconds": 966000000
+    }
+  },
+  {
+    "id": "1yes2zd",
+    "title": "ADP and BLS reports differ on Nov job losses (or not)",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yes2zd/adp_and_bls_reports_differ_on_nov_job_losses_or/",
+    "author": "Brett-_-_",
+    "score": 6,
+    "selftext": "Figure 1 I have the ADP report which shows some job growth in Nov 2026.  The concern that lead primarily to Friday 12/4/26 stock slide was the BLS data which I have in Figure 2.\n\nFigure 2 is the one that got everyone upset and selling Friday 12/4.  Some economic positives include:\n\nFigure 3  Job openings rose. Not bolstering anyone's idea of recession.\n\nFigure 4   The unemployment rate fell to 4.0%. Not bolstering anyone's idea of recession.\n\nThe article title including \"job market running out of road\" ... not sure why they would pick that title.\n\nAside from the Fed being widely expected to raise rates by 1/4 next week, I personally see good potential for a goal line stand in stocks by the bulls.\n\nIt is widely known that tax loss selling happens in early December, then the year end bonuses come into the market.  I know there is \"don't fight the Fed\", but I would submit that there is also \"don't fight the Christmas bonuses\".  Jensen will fade out of the news for a while.  You know how long legal cases take.\n\nThere should be 4 attachents from a discussion with Steve Liesman.",
+    "subreddit": "StockMarket",
+    "created_utc": 1796611862,
+    "thumbnail": "https://preview.redd.it/6018jl2ex16i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=4dfa33c727b2da6a956a6a2cc469f79436383db5",
+    "top_comments": [
+      {
+        "body": "Worth looking past the single month. BLS has payrolls down about 6k in November, but the three months through November still added about 140k combined and the past year about 760k, so it reads more like slowing than shrinking. A monthly change that small is well inside the survey's error band and usually gets revised over the next two reports anyway. The gap with ADP isn't unusual either, since ADP only covers private payrolls from its own client base while BLS includes government. And the 4.0% unemployment rate comes from a separate household survey, which is how it can tick down in the same report.",
         "score": 1,
-        "author": "Mother___Night"
+        "author": "dataporium"
       },
       {
-        "body": "You're asking a really solid question before making a move, which already puts you ahead of most people.\n\n\n\nKeeping it boring at the beginning is honestly a superpower. If your timeline is 10+ years, automating a fixed contribution every paycheck into a low-cost broad index fund lets compounding do the heavy lifting without needing to predict headlines.\n\n\n\nAre you investing inside a retirement account (401k/IRA) or a regular brokerage account?",
+        "body": "adp added 76k jobs. bls lost 6k. unemployment dropped anyway. the november job market is a rorschach test.",
         "score": 1,
-        "author": "SundayLedgerNotes"
+        "author": "PackBorn6865"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1yf7hph",
+    "title": "Investment and interest income at NIO reached about 1.05 billion yuan, backing third-quarter adjusted profit despite a US GAAP loss",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yf7hph/investment_and_interest_income_at_nio_reached/",
+    "author": "Altruistic_Recipe932",
+    "score": 4,
+    "selftext": "About 1.05 billion Chinese yuan of interest and investment income in NIO's December 1 unaudited third-quarter results exceeded the entire non-GAAP adjusted net profit. That line was a 19.0 million yuan second-quarter loss; NIO said the jump came mainly from fair-value changes on equity investments in industry-chain companies. Alongside that non-operating boost, top-line volume expanded, with third-quarter total revenue up 55.8% year over year to about 33.95 billion yuan.\n\nWhen I lined up the figures from the filing, NIO's third-quarter operating loss under US GAAP was 750.2 million yuan, with a 32.8 million yuan net loss. Adding back share-based compensation and a provision in selling, general and administrative expenses put non-GAAP adjusted operating profit at 120.5 million yuan. That adjusted operating profit fell 41.8% from the second quarter, while interest and investment income below the operating line pushed non-GAAP adjusted net profit to 837.9 million yuan.\n\nThird-quarter deliveries totaled 109,178 vehicles, up 25.4% year over year across the NIO, ONVO and FIREFLY brands. Vehicle margin dipped from 18.5% in the second quarter to 17.2%, which NIO attributed mainly to increased raw material costs.\n\nManagement guided fourth-quarter deliveries to between 101,000 and 104,000 vehicles. That guidance represents about a 16.7% to 19.1% year-over-year decline. NIO's delivery update from the same day put October and November at a combined 68,569 vehicles. I subtracted that from the guidance endpoints, leaving an implied December range of 32,431 to 35,431.\n\nManagement said operating cash flow and operating cash flow minus capital expenditures were both positive in the third quarter, though it didn't disclose yuan figures. Equity fair-value swings can't count as recurring auto profit, putting focus on whether December's monthly deliveries hit that implied range and whether fourth-quarter results hold vehicle margin at the third quarter's 17.2%. Does a non-GAAP net profit mark an inflection in automaker earnings like NIO's, or does only a shrinking US GAAP operating loss count once investment fair-value gains are stripped out?\n\nHong Kong shares of NIO represent roughly 0.33% of CNQQ under the December 2 holdings breakdown from the issuer. That portfolio combines mainland A-share equities with Hong Kong-listed names. Behind CQQQ sits the FTSE China Incl A 25% Technology Capped Index, capping mainland A-share inclusion at 25%.",
+    "subreddit": "StockMarket",
+    "created_utc": 1796660830,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Got burnt on this 5 years ago, learned my lesson ",
+        "score": 2,
+        "author": "Sudden-Pineapple-793"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1yf08au",
+    "title": "What is Cash flow based lending?",
+    "url": "https://www.reddit.com/r/business/comments/1yf08au/what_is_cash_flow_based_lending/",
+    "author": "Away-Parfait-6503",
+    "score": 3,
+    "selftext": "Can you guys please elaborate? I just got to know a bit about it...",
+    "subreddit": "business",
+    "created_utc": 1796640443,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "Adding to what's been said: the main difference is what the lender is counting on to get repaid. In a cash flow loan, the primary source of repayment is the business's operating cash flow, so the lender compares the cash the business generates with the principal and interest payments on the loan. In asset-based lending, the loan amount is tied to the value of pledged assets like receivables and inventory, and repayment comes from turning those into cash.\n\n  \nFor buying a retiring owner's business, a few things follow from that:\n\n* The cash flow the bank underwrites is the seller's history, so expect to hand over their tax returns and financial statements, not just a summary of monthly profit.\n* The big question is whether that profit survives the owner leaving. If customers are loyal to the owner personally, expect the lender to ask about it, and a paid transition period where the seller stays on can help.\n* The long-term contracts point above matters even more in a sale: check whether those contracts can be transferred to a new owner without the customer's consent.\n\nCollateral can still be requested even when cash flow is the main basis.",
+        "score": 1,
+        "author": "BreezeCFO"
+      },
+      {
+        "body": "If you have long term contracts in place for the cash flow then they will. Thats how we got ours. But we didnt get the loan to acquire the business but to expand it so it might differ.",
+        "score": 1,
+        "author": "froz3nt"
+      },
+      {
+        "body": "Let's say we want to buy a running boomers business who want to retire or sell his business, the monthly profit is great and covers the EMI, will bank give us the loan without any collateral, basically the collateral is the cash flow in other words?",
+        "score": 1,
+        "author": "Away-Parfait-6503"
+      }
+    ],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "סיכום תגובות לא זמין כרגע."
+  },
+  {
+    "id": "1yfvop3",
+    "title": "Daily General Discussion and Advice Thread - December 08, 2026",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yfvop3/daily_general_discussion_and_advice_thread/",
+    "author": "AutoModerator",
+    "score": 2,
+    "selftext": "Have a general question? Want to offer some commentary on markets? Maybe you would just like to throw out a neat fact that doesn't warrant a self post? Feel free to post here!\n\n​\n\nIf your question is \"I have $10,000, what do I do?\" or other \"advice for my personal situation\" questions, you should include relevant information, such as the following:\n\n* How old are you? What country do you live in?\n* Are you employed/making income? How much?\n* What are your objectives with this money? (Buy a house? Retirement savings?)\n* What is your time horizon? Do you need this money next month? Next 20yrs?\n* What is your risk tolerance? (Do you mind risking it at blackjack or do you need to know its 100% safe?)\n* What are you current holdings? (Do you already have exposure to specific funds and sectors? Any other assets?)\n* Any big debts (include interest rate) or expenses?\n* And any other relevant financial information will be useful to give you a proper answer. .\n\nBe aware that these answers are just opinions of Redditors and should be used as a starting point for your research. You should strongly consider seeing a registered investment adviser if you need professional support before making any financial decisions!",
+    "subreddit": "StockMarket",
+    "created_utc": 1796731286,
+    "thumbnail": "self",
+    "top_comments": [],
+    "summary_he": "תקציר לא זמין (שגיאת AI)",
+    "category_he": "כללי",
+    "comments_summary_he": "אין תגובות משמעותיות למיזם זה."
+  },
+  {
+    "id": "1yf3pec",
+    "title": "With 23/5 trading started, how do companies adapt their earnings announcements?",
+    "url": "https://www.reddit.com/r/StockMarket/comments/1yf3pec/with_235_trading_started_how_do_companies_adapt/",
+    "author": "Gweebird",
+    "score": 2,
+    "selftext": "If you’ve ever watched after hours or pre-market stock moves during earnings announcements you’ll know that the stock can shift violently based on single statements made during the earnings calls. Traders are looking specifically for forward guidance information. At least during closed hours, the swings are contained and a majority of the market is able to absorb the entire message before reacting, but with the 23/5 trading these swings would happen during full trading hours.\n\nSo do companies proceed as usual? Are they even more careful about guidance statements? Or do they all shift to the 8pm closed hour for earnings announcements?",
+    "subreddit": "StockMarket",
+    "created_utc": 1796651583,
+    "thumbnail": "self",
+    "top_comments": [
+      {
+        "body": "They’ll just do it how its always been",
+        "score": 4,
+        "author": "CeramicDrip"
+      },
+      {
+        "body": "The 1 hour gap complete w simultaneous  'news article' saying how bad earnings were even tho they appear pretty good",
+        "score": 1,
+        "author": "bexley831"
+      },
+      {
+        "body": "Most large companies already report right after the close or before the open, so the extended-hours window was already where earnings news landed. A longer trading day mostly changes when people can react, not what the company has to disclose. Companies still have to put results out broadly through filings and press releases so nobody gets an edge, and I'd expect the timing to stay tied to when management and the investor relations team want to get ahead of the call. The more interesting effect is liquidity, since thinner overnight trading can make reactions look bigger than they would be in a busy session.",
+        "score": 1,
+        "author": "konkt_ai"
       }
     ],
     "summary_he": "תקציר לא זמין (שגיאת AI)",
